@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+	<group android:id="@+id/grupo0">
+
+		<item
+       	 android:id="@+id/update"
+			android:icon="@drawable/ic_cloud_download"
+        	android:title="Actualizar"/>
+        <item 
+            android:id="@+id/miSettings"
+        	android:icon="@drawable/ic_settings"
+        	android:title="@string/settings"/>
+        <item 
+            android:id="@+id/wifishare"
+			android:icon="@drawable/ic_wifi"
+			android:title="Compartir Wifi"/>
+       <!-- <item
+            android:icon="@drawable/ic_speedtest"
+            android:id="@+id/speedtest"
+            android:title="SpeedTest" />
+        <item
+            android:icon="@drawable/ic_tutoriales"
+            android:id="@+id/tutoriales"
+            android:title="Tutoriales" /> -->
+        
+       <!-- <item android:id="@+id/serverstatus"
+			android:icon="@drawable/servidor"
+			android:title="Info Servidores"/> -->
+        
+
+	</group>
+
+	<group android:id="@+id/grupo1">
+
+    	<item
+			android:visible="false"
+			android:id="@+id/miPhoneConfg"
+			android:icon="@drawable/ic_wifi_tethering_black_24dp"
+        	android:title="@string/network_mobile"/>
+
+		<item
+            android:icon="@drawable/contacto"
+            android:id="@+id/fb_group"
+            android:title="Soporte" />
+        <item
+            android:icon="@drawable/telegram"
+            android:id="@+id/fb"
+            android:title="Canal Telegram" />
+        <item
+            android:icon="@drawable/telegram"
+            android:id="@+id/group_telegram"
+            android:title="Grupo Telegram" />
+
+	</group>
+
+	<group android:id="@+id/grupo2">
+
+		<item android:id="@+id/miSendFeedback"
+			android:visible="true"
+			android:icon="@drawable/ic_bug_report_black_24dp"
+			android:title="Reportar Error"/>
+
+		<item android:id="@+id/miAbout"
+			android:icon="@drawable/ic_event_note_black_24dp"
+			android:title="Información"/>
+
+	</group>
+	
+	
+</menu>

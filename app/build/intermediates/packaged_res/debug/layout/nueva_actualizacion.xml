@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:ads="http://schemas.android.com/apk/res-auto"
+	android:layout_width="fill_parent"
+	android:gravity="center_horizontal"
+	android:layout_height="fill_parent"
+	android:orientation="vertical">
+
+	<LinearLayout
+		app:cardElevation="3dp"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:layout_margin="35dp"
+		android:background="@drawable/grisrenovar"
+		app:cardCornerRadius="20dp">
+
+		<LinearLayout
+			android:orientation="vertical"
+			android:padding="10dp"
+			android:layout_width="fill_parent"
+			android:layout_height="wrap_content">
+
+			<LinearLayout
+				android:orientation="vertical"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:layout_margin="5dp"
+				android:gravity="center">
+
+				<TextView
+					android:layout_marginBottom="10dp"
+					android:layout_marginTop="10dp"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:textStyle="bold"
+					android:gravity="center"
+					android:textColor="#ffffff"
+					android:text="Actualización Disponible!!"
+					android:textSize="20dp"/>
+
+				<ImageView
+					android:id="@+id/logoon"
+					android:layout_width="100dp"
+					android:layout_height="100dp"
+					android:layout_marginTop="5dp"
+					android:src="@drawable/ap"
+					android:visibility="visible"/>
+
+				<TextView
+					android:layout_marginBottom="5dp"
+					android:id="@+id/textonotas"
+					android:layout_marginTop="10dp"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:autoLink="web"
+					android:textColor="#ffffff"
+					android:gravity="center"
+					android:text="Hola Mundo"
+					android:textSize="15dp"/>
+
+				<LinearLayout
+					android:id="@+id/hadsButton1"
+					android:layout_marginBottom="5dp"
+					android:layout_marginTop="10dp"
+					android:layout_marginStart="20dp"
+					android:layout_marginEnd="20dp"
+					android:layout_width="fill_parent"
+					android:layout_height="wrap_content"
+					android:background="@drawable/gris1"
+					android:gravity="center"
+					android:padding="0dp"
+					android:orientation="horizontal">
+
+					<ImageView
+						android:layout_width="20dp"
+						android:layout_height="45dp"
+						android:src="@drawable/actualizar"
+						android:background="#00000000"
+						android:textColor="#ffffff"
+						android:textStyle="bold"/>
+
+					<TextView
+						android:layout_marginStart="5dp"
+						android:layout_marginEnd="5dp"
+						android:gravity="center"
+						android:layout_width="wrap_content"
+						android:layout_height="fill_parent"
+						android:background="#00000000"
+						android:text="ACTUALIZAR"
+						android:textColor="#ffffff"
+						android:textStyle="bold"/>
+
+					<ImageView
+						android:layout_width="20dp"
+						android:layout_height="45dp"
+						android:src="@drawable/actualizar"
+						android:background="#00000000"
+						android:textColor="#ffffff"
+						android:textStyle="bold"/>
+
+				</LinearLayout>
+
+			</LinearLayout>
+
+		</LinearLayout>
+
+	</LinearLayout>
+
+	<LinearLayout
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:gravity="center"
+		android:padding="0dp"
+		android:orientation="vertical"
+		ads:cardCornerRadius="10.0dip"
+		ads:cardElevation="10.0dip">
+
+		<ImageView
+			android:id="@+id/hadsButton2"
+			android:layout_width="45dp"
+			android:layout_height="45dp"
+			android:src="@drawable/equis"
+			android:background="#00000000"
+			android:textColor="#ffffff"
+			android:textStyle="bold"/>
+
+	</LinearLayout>
+
+</LinearLayout>
+

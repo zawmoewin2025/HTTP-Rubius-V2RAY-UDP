@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+
+	<!-- Style geral do app -->
+    <style name="AppTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+		<item name="android:fontFamily">@font/ubuntur</item>
+		<item name="android:textSize">15sp</item>
+		<item name="colorPrimary">@color/blue</item>
+		<item name="colorPrimaryDark">@color/blue</item>
+		<item name="colorAccent">@color/colorAccent</item>
+		<item name="preferenceTheme">@style/AppPreference</item>
+		<item name="alertDialogTheme">@style/AppAlertDialog</item>
+		<item name="android:windowBackground">@color/green</item>
+		<item name="android:textColor">@color/colorText</item>
+		<item name="android:textColorPrimary">@color/textColorPrimary</item>
+		<item name="android:textColorSecondary">@color/textColorSecondary</item>
+		<item name="android:textColorHint">@color/colorText</item>
+		<item name="android:navigationBarColor">@color/colorSecondaryBackground</item>
+		<item name="buttonTint">@color/colorText</item>
+	</style>
+
+	<!-- Alert Dialog -->
+	<style name="AppAlertDialog" parent="@style/ThemeOverlay.MaterialComponents.Dialog.Alert">
+        <item name="android:textColor">#000000</item>
+		<item name="android:textColorPrimary">#000000</item>
+		<item name="android:textColorSecondary">#000000</item>
+		<item name="android:textColorHint">#000000</item>
+		<item name="buttonBarNegativeButtonStyle">@style/NegativeButtonStyle</item>
+		<item name="buttonBarPositiveButtonStyle">@style/PositiveButtonStyle</item>
+		<item name="buttonBarNeutralButtonStyle">@style/NeutralButtonStyle</item>
+	</style>
+	<style name="NegativeButtonStyle" parent="Widget.MaterialComponents.Button.TextButton.Dialog">
+    <item name="android:textColor">#000000</item>
+	</style>
+	
+	<style name="NeutralButtonStyle" parent="Widget.MaterialComponents.Button.TextButton.Dialog">
+    <item name="android:textColor">#000000</item>
+	</style>
+	
+	<style name="PositiveButtonStyle" parent="Widget.MaterialComponents.Button.TextButton.Dialog">
+	<item name="android:textColor">#000000</item>
+	</style>
+    
+    <style name="MyProgressDialog" parent="@android:style/Theme.DeviceDefault.Dialog">
+        <item name="android:fontFamily">@font/ubuntur</item>
+        <item name="android:textColorPrimary">#333333</item>
+        <item name="android:textColorSecondary">#333333</item>
+    </style>
+    
+
+
+
+
+	<!-- Preference Theme -->
+	<style name="AppPreference"
+        parent="PreferenceThemeOverlay">
+		<item name="android:textSize">14sp</item>
+		<item name="android:textColorPrimary">@color/udp1</item>
+		<item name="android:textColorSecondary">@color/udp2</item>
+	</style>
+    
+    <style name="AlertDialogTheme" parent="Theme.MaterialComponents.Light.Dialog.Alert">
+        <item name="android:background">#2a3839</item>
+        <item name="buttonBarNegativeButtonStyle">@style/NegativeButtonStylewith</item>
+		<item name="buttonBarPositiveButtonStyle">@style/PositiveButtonStylewith</item>
+		<item name="buttonBarNeutralButtonStyle">@style/NeutralButtonStylewith</item>
+    </style>
+    
+    <style name="NegativeButtonStylewith" parent="Widget.MaterialComponents.Button.TextButton.Dialog">
+    <item name="android:textColor">@color/colorAccent</item>
+	</style>
+	
+	<style name="NeutralButtonStylewith" parent="Widget.MaterialComponents.Button.TextButton.Dialog">
+    <item name="android:textColor">@color/colorAccent</item>
+	</style>
+	
+	<style name="PositiveButtonStylewith" parent="Widget.MaterialComponents.Button.TextButton.Dialog">
+	<item name="android:textColor">@color/colorAccent</item>
+	</style>
+    
+    <style name="CustomOutlinedBox" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/input_color</item>
+        <item name="android:textColorHint">#ffffff</item>
+        <item name="hintTextColor">#ffffff</item>
+        <item name="android:textColorHint">#ffffff</item>
+    </style>
+
+
+	<!-- Toolbar theme -->
+	<style name="ToolbarTheme" parent="@style/ThemeOverlay.AppCompat.Dark.ActionBar">
+		<item name="android:textColorPrimary">@color/white</item>
+		<item name="actionMenuTextColor">@android:color/holo_green_light</item>
+		<item name="colorAccent">@color/gray</item>
+		<item name="colorControlNormal">@color/white</item>
+		<item name="colorControlActivated">@color/blue</item>
+		<item name="colorControlHighlight">@color/gray2</item>
+
+	</style>
+
+	<!-- Necessario para o modo noturno-->
+	<style name="AppTheme.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar" />
+	<style name="AppTheme.PopupOverlay" parent="ThemeOverlay.AppCompat.Light"/>
+
+	<style name="Toolbar.TitleText" parent="TextAppearance.Widget.AppCompat.Toolbar.Title">
+		<item name="android:fontFamily">@font/fixedsys</item>
+		<item name="android:textColor">@color/white</item>
+		<item name="android:textSize">21dp</item>
+		<item name="android:textStyle">bold</item>
+	</style>
+
+	<style name="Toolbar.SubTitleText" parent="TextAppearance.Widget.AppCompat.Toolbar.Title">
+		<item name="android:fontFamily">@font/ubuntur</item>
+		<item name="android:textColor">#FF9E00FF</item>
+		<item name="android:textSize">11sp</item>
+	</style>
+
+	<!-- Style for Splash Screen -->
+	<style name="SplashScreenTheme" parent="@style/Theme.AppCompat.Light.NoActionBar">
+		<item name="windowActionBar">false</item>
+		<item name="windowNoTitle">true</item>
+		<item name="colorPrimary">#000000</item>
+		<item name="colorPrimaryDark">#000000</item>
+		<item name="colorAccent">@color/colorAccent</item>
+		<item name="android:navigationBarColor">#000000</item>
+	</style>
+
+	<style name="alert_dialog" parent="android:Theme.Dialog">
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowIsTranslucent">false</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowFullscreen">false</item>
+        <item name="android:windowBackground">@color/float_transparent</item>
+        <item name="android:windowAnimationStyle">@null</item>
+		<item name="android:backgroundDimEnabled">true</item>
+		<item name="android:backgroundDimAmount">0.4</item>
+    </style>
+
+    <style name="dialog_blue_button" parent="android:Widget.Button">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">#152021</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">#ffffff</item>
+    </style>
+    
+    <style name="AppThemeLogin" parent="Theme.AppCompat.DayNight.NoActionBar">
+		<item name="colorAccent">@color/white</item>
+		<item name="alertDialogTheme">@style/AppAlertDialogLogin</item>
+
+		<item name="android:textColor">@color/colorText</item>
+		<item name="android:textColorHint">@color/colorText</item>
+
+		<item name="buttonTint">@color/colorText</item>
+		<item name="android:windowBackground">#ffffff</item>
+	</style>
+
+	<!-- Alert Dialog -->
+	<style name="AppAlertDialogLogin"
+        parent="Theme.AppCompat.Light.Dialog.Alert">
+		<item name="colorAccent">@color/colorText2</item>
+		<item name="android:textColor">@color/colorText2</item>
+		<item name="android:textColorHint">@color/blue</item>
+		<item name="buttonTint">#000000</item>
+		<item name="android:windowBackground">#ffffff</item>
+	</style>
+    <style name="MySnackbar" parent="Widget.MaterialComponents.Snackbar">
+    </style>
+    
+    <style name="ThemeOverlay.PopupTheme" parent="Theme.AppCompat.Light" >
+        <item name="android:textColor">#000000</item>
+
+    </style>
+    
+    <style name="ThemeOverlay.PopupTheme2" parent="Theme.AppCompat.Light" >
+        <item name="colorAccent">@color/colorAccent</item>
+        <item name="android:textColor">#ffffff</item>
+        <item name="buttonTint">@color/colorAccent</item>
+        <item name="android:colorBackground">@color/blue</item>
+
+    </style>
+
+
+</resources>

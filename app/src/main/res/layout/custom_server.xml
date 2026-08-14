@@ -1,0 +1,677 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	android:id="@+id/scroll_adserver"
+	android:background="#ff2a3839"
+	android:layout_width="wrap_content"
+	android:layout_height="wrap_content">
+
+	<LinearLayout
+		android:orientation="vertical"
+		android:padding="10.0dip"
+		android:layout_width="fill_parent"
+		android:layout_height="wrap_content">
+
+		<TextView
+			android:textAppearance="?android:textAppearanceLarge"
+			android:textSize="20.0dip"
+			android:textStyle="bold"
+			android:textColor="#FF9E00FF"
+			android:layout_width="fill_parent"
+			android:layout_height="wrap_content"
+			android:layout_marginLeft="10.0dip"
+			android:layout_marginTop="10.0dip"
+			android:layout_marginBottom="20.0dip"
+			android:text="Añadir Servidor"/>
+
+		<LinearLayout
+			android:orientation="horizontal"
+			android:visibility="gone"
+			android:layout_width="fill_parent"
+			android:layout_height="wrap_content"
+			android:layout_marginTop="10.0dip">
+
+			<LinearLayout
+				android:orientation="horizontal"
+				android:layout_width="220.0dip"
+				android:layout_height="wrap_content">
+
+				<TextView
+					android:textAppearance="?android:textAppearanceSmall"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:text="Server Name"/>
+
+			</LinearLayout>
+
+			<LinearLayout
+				android:orientation="horizontal"
+				android:visibility="gone"
+				android:layout_width="fill_parent"
+				android:layout_height="wrap_content">
+
+				<TextView
+					android:textAppearance="?android:textAppearanceSmall"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:text="Flag"/>
+
+			</LinearLayout>
+
+		</LinearLayout>
+
+		<LinearLayout
+			android:orientation="horizontal"
+			android:layout_width="fill_parent"
+			android:layout_height="wrap_content">
+
+			<LinearLayout
+				android:orientation="horizontal"
+				android:layout_width="fill_parent"
+				android:layout_height="wrap_content"
+				android:layout_marginEnd="5.0dip">
+
+				<com.google.android.material.textfield.TextInputEditText
+					android:id="@+id/sName"
+					android:layout_width="fill_parent"
+					android:layout_height="wrap_content"
+					android:hint="Server Name"
+					android:ems="10"
+					android:layout_weight="1.0"
+					android:inputType="text"/>
+
+				<com.google.android.material.textfield.TextInputEditText
+					android:id="@+id/sFlag"
+					android:layout_width="fill_parent"
+					android:layout_height="wrap_content"
+					android:hint="Flag ej: co"
+					android:ems="10"
+					android:maxLength="2"
+					android:layout_weight="3.0"
+					android:inputType="text"/>
+
+			</LinearLayout>
+
+		</LinearLayout>
+
+		<LinearLayout
+			android:orientation="horizontal"
+			android:visibility="gone"
+			android:layout_width="fill_parent"
+			android:layout_height="wrap_content">
+
+			<LinearLayout
+				android:orientation="horizontal"
+				android:layout_width="fill_parent"
+				android:layout_height="wrap_content">
+
+				<TextView
+					android:textAppearance="?android:textAppearanceSmall"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:text="Server Host"/>
+
+			</LinearLayout>
+
+		</LinearLayout>
+
+		<LinearLayout
+			android:orientation="horizontal"
+			android:layout_width="fill_parent"
+			android:layout_height="wrap_content"
+			android:layout_marginTop="5.0dip">
+
+			<com.google.android.material.textfield.TextInputEditText
+				android:id="@+id/sHost"
+				android:layout_width="fill_parent"
+				android:layout_height="wrap_content"
+				android:hint="Server Host"
+				android:ems="10"
+				android:layout_weight="1.0"
+				android:inputType="text"/>
+
+			<com.google.android.material.textfield.TextInputEditText
+				android:id="@+id/sPais"
+				android:layout_width="fill_parent"
+				android:layout_height="wrap_content"
+				android:hint="Pais del Servidor"
+				android:ems="10"
+				android:layout_weight="2.0"
+				android:inputType="text"/>
+
+		</LinearLayout>
+
+		<LinearLayout
+			android:orientation="horizontal"
+			android:visibility="gone"
+			android:layout_width="fill_parent"
+			android:layout_height="wrap_content">
+
+			<LinearLayout
+				android:orientation="horizontal"
+				android:layout_width="170.0dip"
+				android:layout_height="wrap_content">
+
+				<TextView
+					android:textAppearance="?android:textAppearanceSmall"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:text="Server Port"/>
+
+			</LinearLayout>
+
+			<LinearLayout
+				android:orientation="horizontal"
+				android:layout_width="fill_parent"
+				android:layout_height="wrap_content">
+
+				<TextView
+					android:textAppearance="?android:textAppearanceSmall"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:text="SSL Port"/>
+
+			</LinearLayout>
+
+		</LinearLayout>
+
+		<LinearLayout
+			android:orientation="horizontal"
+			android:layout_width="fill_parent"
+			android:layout_height="wrap_content"
+			android:layout_marginEnd="5.0dip">
+
+			<com.google.android.material.textfield.TextInputEditText
+				android:id="@+id/sPort"
+				android:layout_width="fill_parent"
+				android:layout_height="wrap_content"
+				android:hint="Server Port"
+				android:ems="10"
+				android:layout_weight="1.0"
+				android:inputType="number"/>
+
+			<com.google.android.material.textfield.TextInputEditText
+				android:id="@+id/sslPort"
+				android:layout_width="fill_parent"
+				android:layout_height="wrap_content"
+				android:hint="SSL Port"
+				android:ems="10"
+				android:layout_weight="1.0"
+				android:inputType="number"/>
+
+		</LinearLayout>
+
+		<LinearLayout
+			android:orientation="horizontal"
+			android:visibility="gone"
+			android:layout_width="fill_parent"
+			android:layout_height="wrap_content">
+
+			<LinearLayout
+				android:orientation="horizontal"
+				android:layout_width="220.0dip"
+				android:layout_height="wrap_content">
+
+				<TextView
+					android:textAppearance="?android:textAppearanceSmall"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:text="Proxy Host"/>
+
+			</LinearLayout>
+
+			<LinearLayout
+				android:orientation="horizontal"
+				android:layout_width="fill_parent"
+				android:layout_height="wrap_content">
+
+				<TextView
+					android:textAppearance="?android:textAppearanceSmall"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:text="Proxy Port"/>
+
+			</LinearLayout>
+
+		</LinearLayout>
+
+		<LinearLayout
+			android:orientation="horizontal"
+			android:layout_width="fill_parent"
+			android:layout_height="wrap_content"
+			android:layout_marginTop="0.0dip">
+
+			<LinearLayout
+				android:layout_width="220.0dip"
+				android:layout_height="wrap_content"
+				android:layout_marginEnd="5.0dip">
+
+				<com.google.android.material.textfield.TextInputEditText
+					android:id="@+id/rHost"
+					android:layout_width="fill_parent"
+					android:layout_height="wrap_content"
+					android:hint="Proxy Host"
+					android:ems="10"
+					android:inputType="text"/>
+
+			</LinearLayout>
+
+			<LinearLayout
+				android:layout_width="fill_parent"
+				android:layout_height="wrap_content"
+				android:layout_marginStart="5.0dip">
+
+				<com.google.android.material.textfield.TextInputEditText
+					android:id="@+id/rPort"
+					android:layout_width="fill_parent"
+					android:layout_height="wrap_content"
+					android:hint="Proxy Port"
+					android:ems="10"
+					android:inputType="number"/>
+
+			</LinearLayout>
+
+		</LinearLayout>
+
+		<LinearLayout
+			android:orientation="horizontal"
+			android:visibility="gone"
+			android:layout_width="fill_parent"
+			android:layout_height="wrap_content">
+
+			<LinearLayout
+				android:orientation="horizontal"
+				android:layout_width="170.0dip"
+				android:layout_height="wrap_content">
+
+				<TextView
+					android:textAppearance="?android:textAppearanceSmall"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:text="Username"/>
+
+			</LinearLayout>
+
+			<LinearLayout
+				android:orientation="horizontal"
+				android:layout_width="fill_parent"
+				android:layout_height="wrap_content">
+
+				<TextView
+					android:textAppearance="?android:textAppearanceSmall"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:text="Password"/>
+
+			</LinearLayout>
+
+		</LinearLayout>
+
+		<LinearLayout
+			android:orientation="horizontal"
+			android:layout_width="fill_parent"
+			android:layout_height="wrap_content"
+			android:layout_marginTop="0.0dip">
+
+			<LinearLayout
+				android:orientation="horizontal"
+				android:layout_width="fill_parent"
+				android:layout_height="wrap_content"
+				android:layout_marginEnd="5.0dip">
+
+				<com.google.android.material.textfield.TextInputEditText
+					android:id="@+id/user"
+					android:layout_width="fill_parent"
+					android:layout_height="wrap_content"
+					android:hint="Username"
+					android:ems="10"
+					android:layout_weight="1.0"
+					android:inputType="text"/>
+
+				<com.google.android.material.textfield.TextInputEditText
+					android:id="@+id/pass"
+					android:layout_width="fill_parent"
+					android:layout_height="wrap_content"
+					android:hint="Password"
+					android:ems="10"
+					android:layout_weight="1.0"
+					android:inputType="text"/>
+
+			</LinearLayout>
+
+		</LinearLayout>
+
+		<LinearLayout
+			android:orientation="horizontal"
+			android:layout_width="fill_parent"
+			android:layout_height="wrap_content">
+
+			<LinearLayout
+				android:gravity="center"
+				android:orientation="horizontal"
+				android:paddingTop="10.0dip"
+				android:layout_width="fill_parent"
+				android:layout_height="wrap_content">
+
+				<TextView
+					android:textAppearance="?android:textAppearanceSmall"
+					android:textColor="#FFAB00FF"
+					android:layout_gravity="center"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:text="Tipo de Conexion"/>
+
+			</LinearLayout>
+
+		</LinearLayout>
+
+		<RelativeLayout
+			android:gravity="center"
+			android:layout_width="fill_parent"
+			android:layout_height="wrap_content">
+
+			<CheckBox
+				android:id="@+id/useInject"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"/>
+
+			<TextView
+				android:textSize="10.0sp"
+				android:id="@+id/heh"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:text="SSH/PROXY"
+				android:layout_toRightOf="@id/useInject"
+				android:layout_centerInParent="true"/>
+
+			<CheckBox
+				android:id="@+id/useSSL"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:layout_toRightOf="@id/heh"/>
+
+			<TextView
+				android:textSize="10.0sp"
+				android:id="@+id/pak"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:text="SNI"
+				android:layout_toRightOf="@id/useSSL"
+				android:layout_centerInParent="true"/>
+
+			<CheckBox
+				android:id="@+id/useWSpayload"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:layout_toRightOf="@id/pak"/>
+
+			<TextView
+				android:textSize="10.0sp"
+				android:id="@+id/sslpaytxt"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:text="SSL+PAY"
+				android:layout_toRightOf="@id/useWSpayload"
+				android:layout_centerInParent="true"/>
+
+		</RelativeLayout>
+
+		<RelativeLayout
+			android:gravity="center"
+			android:layout_width="fill_parent"
+			android:layout_height="wrap_content">
+
+			<CheckBox
+				android:id="@+id/useDirect"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"/>
+
+			<TextView
+				android:textSize="10.0sp"
+				android:id="@+id/pak2"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:text="DIRECT"
+				android:layout_toRightOf="@id/useDirect"
+				android:layout_centerInParent="true"/>
+
+			<CheckBox
+				android:id="@+id/mahina"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:layout_toRightOf="@id/pak2"/>
+
+			<TextView
+				android:textSize="10.0sp"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:text="SLOW DNS"
+				android:layout_toRightOf="@id/mahina"
+				android:layout_centerInParent="true"/>
+
+		</RelativeLayout>
+
+		<LinearLayout
+			android:orientation="horizontal"
+			android:visibility="gone"
+			android:layout_width="fill_parent"
+			android:layout_height="wrap_content">
+
+			<LinearLayout
+				android:orientation="horizontal"
+				android:id="@+id/spy"
+				android:layout_width="fill_parent"
+				android:layout_height="wrap_content">
+
+				<TextView
+					android:textAppearance="?android:textAppearanceSmall"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:text="Custom Payload"/>
+
+			</LinearLayout>
+
+		</LinearLayout>
+
+		<LinearLayout
+			android:layout_width="fill_parent"
+			android:layout_height="wrap_content"
+			android:id="@+id/payloadLayout"
+			android:visibility="gone"
+			android:layout_marginTop="10.0dip">
+
+			<com.google.android.material.textfield.TextInputEditText
+				android:id="@+id/cPayload"
+				android:layout_width="fill_parent"
+				android:layout_height="wrap_content"
+				android:hint="Payload"
+				android:ems="10"
+				android:inputType="text"/>
+
+		</LinearLayout>
+
+		<LinearLayout
+			android:orientation="horizontal"
+			android:id="@+id/spi"
+			android:visibility="gone"
+			android:layout_width="fill_parent"
+			android:layout_height="wrap_content">
+
+			<TextView
+				android:textAppearance="?android:textAppearanceSmall"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:text="SNI ex: (m.facebook.com"/>
+
+		</LinearLayout>
+
+		<LinearLayout
+			android:layout_width="fill_parent"
+			android:id="@+id/sniLayout"
+			android:visibility="gone"
+			android:layout_height="wrap_content"
+			android:layout_marginTop="10.0dip">
+
+			<com.google.android.material.textfield.TextInputEditText
+				android:id="@+id/sni"
+				android:layout_width="fill_parent"
+				android:layout_height="wrap_content"
+				android:hint="SNI Host"
+				android:ems="10"
+				android:inputType="text"/>
+
+		</LinearLayout>
+
+		<LinearLayout
+			android:orientation="horizontal"
+			android:visibility="gone"
+			android:layout_width="fill_parent"
+			android:layout_height="wrap_content">
+
+			<TextView
+				android:textAppearance="?android:textAppearanceSmall"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:text="Custom Payload"/>
+
+		</LinearLayout>
+
+		<LinearLayout
+			android:orientation="vertical"
+			android:id="@+id/slowLayout"
+			android:visibility="gone"
+			android:layout_width="fill_parent"
+			android:layout_height="wrap_content">
+
+			<LinearLayout
+				android:orientation="horizontal"
+				android:visibility="gone"
+				android:layout_width="fill_parent"
+				android:layout_height="wrap_content">
+
+				<TextView
+					android:textAppearance="?android:textAppearanceSmall"
+					android:gravity="center"
+					android:layout_gravity="center"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:text="Slowchave"/>
+
+			</LinearLayout>
+
+			<LinearLayout
+				android:layout_width="fill_parent"
+				android:layout_height="wrap_content"
+				android:layout_marginTop="10.0dip">
+
+				<com.google.android.material.textfield.TextInputEditText
+					android:id="@+id/pubkey"
+					android:layout_width="fill_parent"
+					android:layout_height="wrap_content"
+					android:hint="Pub Key"
+					android:ems="10"
+					android:inputType="text"/>
+
+			</LinearLayout>
+
+			<LinearLayout
+				android:orientation="horizontal"
+				android:visibility="gone"
+				android:layout_width="fill_parent"
+				android:layout_height="wrap_content">
+
+				<TextView
+					android:textAppearance="?android:textAppearanceSmall"
+					android:gravity="center"
+					android:layout_gravity="center"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:text="Nameserver"/>
+
+			</LinearLayout>
+
+			<LinearLayout
+				android:layout_width="fill_parent"
+				android:layout_height="wrap_content"
+				android:layout_marginTop="10.0dip">
+
+				<com.google.android.material.textfield.TextInputEditText
+					android:id="@+id/ns"
+					android:layout_width="fill_parent"
+					android:layout_height="wrap_content"
+					android:hint="NameServer"
+					android:ems="10"
+					android:inputType="text"/>
+
+			</LinearLayout>
+
+			<LinearLayout
+				android:orientation="horizontal"
+				android:visibility="gone"
+				android:layout_width="fill_parent"
+				android:layout_height="wrap_content">
+
+				<TextView
+					android:textAppearance="?android:textAppearanceSmall"
+					android:gravity="center"
+					android:layout_gravity="center"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:text="Slowdns"/>
+
+			</LinearLayout>
+
+			<LinearLayout
+				android:layout_width="fill_parent"
+				android:layout_height="wrap_content"
+				android:layout_marginTop="10.0dip">
+
+				<com.google.android.material.textfield.TextInputEditText
+					android:id="@+id/dns"
+					android:layout_width="fill_parent"
+					android:layout_height="wrap_content"
+					android:hint="SlowDNS"
+					android:ems="10"
+					android:inputType="text"/>
+
+			</LinearLayout>
+
+			<LinearLayout
+				android:orientation="horizontal"
+				android:visibility="gone"
+				android:layout_width="fill_parent"
+				android:layout_height="wrap_content">
+
+				<TextView
+					android:textAppearance="?android:textAppearanceSmall"
+					android:gravity="center"
+					android:layout_gravity="center"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:text="Info"/>
+
+			</LinearLayout>
+
+			<LinearLayout
+				android:layout_width="fill_parent"
+				android:layout_height="wrap_content"
+				android:layout_marginTop="10.0dip">
+
+				<com.google.android.material.textfield.TextInputEditText
+					android:id="@+id/sInfo"
+					android:visibility="gone"
+					android:layout_width="fill_parent"
+					android:layout_height="wrap_content"
+					android:hint="Server Info"
+					android:ems="10"
+					android:inputType="text"/>
+
+			</LinearLayout>
+
+		</LinearLayout>
+
+	</LinearLayout>
+
+</ScrollView>
+

@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:ads="http://schemas.android.com/apk/res-auto"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="@drawable/appfondo"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    
+    <LinearLayout
+        android:gravity="center"
+        android:orientation="vertical"
+        android:id="@+id/carga"
+        android:background="#FF000000"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        
+        <ImageView
+            android:id="@+id/splash_gif"
+            android:layout_width="130dp"
+            android:layout_height="130dp"
+            android:src="@drawable/gato" />
+        
+    </LinearLayout>
+    
+    <LinearLayout
+        android:orientation="vertical"
+        android:id="@+id/login"
+        android:visibility="visible"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+            
+            <LinearLayout
+                android:gravity="bottom|center"
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1.0">
+                
+                <pl.droidsonroids.gif.GifImageView
+                    android:layout_width="100dp"
+                    android:layout_height="100dp"
+                    android:src="@drawable/gato" />
+                
+                <LinearLayout
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+                    
+                    <TextView
+                        android:textSize="25dp"
+                        android:textStyle="bold|italic"
+                        android:textColor="#FF09C500"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="10dp"
+                        android:text="NetFree " />
+                    
+                    <TextView
+                        android:textSize="25dp"
+                        android:textStyle="bold|italic"
+                        android:textColor="#FFFFFFFF"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="10dp"
+                        android:text="MX " />
+                    
+                </LinearLayout>
+                
+            </LinearLayout>
+            
+            <LinearLayout
+                android:gravity="center|top"
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1.0"
+                android:paddingStart="30dp"
+                android:paddingEnd="30dp">
+                
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:background="@drawable/gris11"
+                    android:padding="20dp"
+                    android:paddingBottom="20dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+                    
+                    <RelativeLayout
+                        android:orientation="vertical"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+                        
+                        <EditText
+                            android:textStyle="bold|italic"
+                            android:id="@+id/correo1"
+                            android:background="@drawable/gris12"
+                            android:padding="10dp"
+                            android:layout_width="match_parent"
+                            android:layout_height="40dp"
+                            android:layout_marginTop="7dp"
+                            android:ems="10"
+                            android:inputType="textPersonName"
+                            android:textAlignment="center" />
+                        
+                        <LinearLayout
+                            android:background="@drawable/gris11"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:paddingStart="2dp"
+                            android:paddingEnd="2dp"
+                            android:layout_marginStart="15dp">
+                            
+                            <TextView
+                                android:textSize="10dp"
+                                android:textStyle="italic"
+                                android:textColor="#FF09C500"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="1dp"
+                                android:text="CORREO "
+                                android:paddingStart="5dp"
+                                android:paddingEnd="5dp" />
+                            
+                        </LinearLayout>
+                        
+                    </RelativeLayout>
+                    
+                    <RelativeLayout
+                        android:orientation="vertical"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="3dp">
+                        
+                        <EditText
+                            android:textStyle="bold|italic"
+                            android:id="@+id/contrasena1"
+                            android:background="@drawable/gris12"
+                            android:padding="10dp"
+                            android:layout_width="match_parent"
+                            android:layout_height="40dp"
+                            android:layout_marginTop="7dp"
+                            android:ems="10"
+                            android:inputType="textPassword"
+                            android:textAlignment="center" />
+                        
+                        <LinearLayout
+                            android:background="@drawable/gris11"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:paddingStart="2dp"
+                            android:paddingEnd="2dp"
+                            android:layout_marginStart="15dp">
+                            
+                            <TextView
+                                android:textSize="10dp"
+                                android:textColor="#FF09C500"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="1dp"
+                                android:text="CONTRASEÑA "
+                                android:paddingStart="5dp"
+                                android:paddingEnd="5dp" />
+                            
+                        </LinearLayout>
+                        
+                    </RelativeLayout>
+                    
+                    <Button
+                        app:backgroundTint="@color/colorAccent"
+                        android:id="@+id/loginl"
+                        android:textSize="12dp"
+                        android:textStyle="bold|italic"
+                        android:textColor="#FF000000"
+                        android:gravity="center"
+                        android:layout_gravity="center"
+                        android:background="@drawable/gris3"
+                        android:clickable="true"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginBottom="2dp"
+                        android:text="INICIAR"
+                        app:cornerRadius="5dp" />
+                    
+                    <Button
+                        app:backgroundTint="#2a3839"
+                        android:textSize="12dp"
+                        android:textStyle="bold|italic"
+                        android:textColor="#FFFFFFFF"
+                        android:gravity="center"
+                        android:layout_gravity="center"
+                        android:onClick="btnRegistrar"
+                        android:background="@drawable/gris4"
+                        android:visibility="visible"
+                        android:clickable="true"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginBottom="2dp"
+                        android:text="REGISTRARSE"
+                        app:cornerRadius="5dp" />
+                    
+                    <LinearLayout
+                        android:gravity="bottom"
+                        android:orientation="horizontal"
+                        android:background="@drawable/gris11"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+                        
+                        <LinearLayout
+                            android:gravity="start"
+                            android:orientation="vertical"
+                            android:background="@drawable/gris11"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content">
+                            
+                            <TextView
+                                android:textSize="10dp"
+                                android:textStyle="italic"
+                                android:textColor="#FFFFFFFF"
+                                android:id="@+id/btninicio"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="10dp"
+                                android:text="Volver al Inicio "
+                                android:paddingStart="5dp"
+                                android:paddingEnd="5dp" />
+                            
+                        </LinearLayout>
+                        
+                        <LinearLayout
+                            android:gravity="end"
+                            android:orientation="vertical"
+                            android:background="@drawable/gris11"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+                            
+                            <TextView
+                                android:textSize="13dp"
+                                android:textStyle="italic"
+                                android:textColor="#FF008900"
+                                android:id="@+id/olvidasteContra"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="10dp"
+                                android:text="Olvidaste tu Contraseña? "
+                                android:paddingStart="5dp"
+                                android:paddingEnd="5dp" />
+                            
+                        </LinearLayout>
+                        
+                    </LinearLayout>
+                    
+                </LinearLayout>
+                
+                <TextView
+                    android:visibility="gone"
+                    android:textSize="12dp"
+                    android:textStyle="italic"
+                    android:textColor="#FFFFFFFF"
+                    android:id="@+id/volveraverificar"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="Volver a enviar correo!! "
+                    android:paddingStart="5dp"
+                    android:paddingEnd="5dp" />
+                
+            </LinearLayout>
+            
+            <LinearLayout
+                android:gravity="center|top"
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:paddingStart="30dp"
+                android:paddingEnd="30dp">
+                
+                <TextView
+                    android:textSize="11dp"
+                    android:textStyle="bold"
+                    android:textColor="#FFBEBEBE"
+                    android:id="@+id/config_version_app_infolo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Versión" />
+                
+                <TextView
+                    android:textColor="#FF5D5D5D"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="5dp"
+                    android:text="©NetFree Mexico 2023"
+                    android:paddingStart="5dp"
+                    android:paddingEnd="5dp" />
+                
+            </LinearLayout>
+            
+        </LinearLayout>
+        
+    </LinearLayout>
+    
+</LinearLayout>

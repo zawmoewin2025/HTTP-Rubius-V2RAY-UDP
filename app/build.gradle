@@ -1,0 +1,98 @@
+plugins {
+    id 'com.android.application'
+    id 'com.google.gms.google-services'
+    id 'org.jetbrains.kotlin.android'
+}
+
+android {
+    compileSdk 33
+    buildToolsVersion "33.0.0"
+
+    defaultConfig {
+        applicationId "com.netfreemexico.netfreemx"
+        minSdk 21
+        targetSdk 33
+        versionCode 21
+        versionName "21"
+        multiDexEnabled true
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+    
+    kotlinOptions {
+        jvmTarget = '11'
+    }
+    
+    buildFeatures {
+        viewBinding true
+    }
+    
+    packagingOptions {
+        pickFirst 'META-INF/INDEX.LIST'
+        pickFirst 'META-INF/io.netty.versions.properties'
+        exclude 'META-INF/DEPENDENCIES'
+        exclude 'META-INF/LICENSE'
+        exclude 'META-INF/LICENSE.txt'
+        exclude 'META-INF/NOTICE'
+        exclude 'META-INF/NOTICE.txt'
+    }
+}
+
+dependencies {
+    implementation fileTree(dir: 'libs', include: ['*.jar'])
+    implementation files('libs/libv2ray.aar')
+    
+    // ✅ CoordinatorLayout ကို ထည့်ပါ
+    implementation 'androidx.coordinatorlayout:coordinatorlayout:1.2.0'
+    
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    implementation 'androidx.multidex:multidex:2.0.1'
+    
+    // ✅ Material Design ကို 1.8.0 ပြန်ချပါ (1.9.0 မှာ issue ရှိတယ်)
+    implementation 'com.google.android.material:material:1.8.0'
+    
+    implementation 'com.google.firebase:firebase-bom:31.1.1'
+    implementation 'com.google.firebase:firebase-messaging:23.1.1'
+    implementation 'com.pnikosis:materialish-progress:1.0'
+    implementation 'androidx.cardview:cardview:1.0.0'
+    implementation 'org.conscrypt:conscrypt-android:2.5.2'
+    implementation 'com.google.android.play:core:1.10.3'
+    implementation 'androidx.preference:preference:1.0.0'
+    implementation 'pl.droidsonroids.gif:android-gif-drawable:1.2.25'
+    implementation 'com.github.doctoror.particlesdrawable:library:1.0.9'
+    implementation 'net.i2p.crypto:eddsa:0.3.0'
+    
+    implementation 'org.mindrot:jbcrypt:0.4'
+    implementation 'com.trilead:trilead-ssh2:1.0.0-build222'
+    
+    implementation 'com.github.kimchangyoun:rootbeerFresh:0.0.10'
+    implementation 'com.google.android.gms:play-services-ads:22.0.0'
+    
+    implementation "androidx.lifecycle:lifecycle-extensions:2.2.0"
+    implementation "androidx.lifecycle:lifecycle-runtime:2.5.1"
+    implementation "androidx.lifecycle:lifecycle-viewmodel-ktx:2.5.1"
+    
+    implementation 'com.github.bumptech.glide:glide:4.14.2'
+    annotationProcessor 'com.github.bumptech.glide:compiler:4.14.2'
+    implementation 'com.google.firebase:firebase-auth:21.1.0'
+    implementation 'com.github.GrenderG:Toasty:1.5.2'
+    implementation 'com.github.paolorotolo:appintro:v5.1.0'
+    implementation 'com.google.android.gms:play-services-auth:20.5.0'
+    implementation 'de.hdodenhof:circleimageview:3.1.0'
+    implementation 'com.squareup.picasso:picasso:2.8'
+    implementation 'com.squareup.okhttp3:okhttp:4.10.0'
+    implementation 'com.android.volley:volley:1.2.1'
+    implementation 'com.github.HBiSoft:PickiT:2.0.5'
+    implementation 'com.airbnb.android:lottie:6.0.0'
+}

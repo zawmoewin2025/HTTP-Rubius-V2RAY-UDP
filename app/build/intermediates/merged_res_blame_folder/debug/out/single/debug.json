@@ -1,0 +1,1854 @@
+[
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xhdpi_ic_description_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xhdpi/ic_description_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_argentina.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_argentina.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-hdpi_ic_mode_edit_white_48dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-hdpi/ic_mode_edit_white_48dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxhdpi_ic_lock_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxhdpi/ic_lock_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/anim_grow.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/anim/grow.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_simple_spinner_dropdown.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/simple_spinner_dropdown.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_nubeu.gif.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/nubeu.gif"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_top.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/top.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-mdpi_ic_wkk.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-pngs-48:/drawable-mdpi/ic_wkk.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxxhdpi_ic_wifi_tethering_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxxhdpi/ic_wifi_tethering_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxxhdpi_ic_rate_review_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxxhdpi/ic_rate_review_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_banner1.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/banner1.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_launchvpn.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/launchvpn.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/font_googlesans.ttf.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/font/googlesans.ttf"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_done_white.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_done_white.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-anydpi-v21_ic_mode_edit_black_24dp.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-anydpi-v21/ic_mode_edit_black_24dp.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_search_icon.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/search_icon.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-mdpi_ic_visibility_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-mdpi/ic_visibility_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_nav_header.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/nav_header.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_politica.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/politica.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxhdpi_ic_rate_review_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxhdpi/ic_rate_review_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_pref_dialog_edittext_fix.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/pref_dialog_edittext_fix.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_contacto.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/contacto.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxxhdpi_ic_mode_edit_white_48dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxxhdpi/ic_mode_edit_white_48dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/anim_modal_in.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/anim/modal_in.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-mdpi-v4_toogle_option.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-mdpi-v4/toogle_option.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_background_rounded.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/background_rounded.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_venezuela.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_venezuela.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-mdpi_ic_bug_report_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-mdpi/ic_bug_report_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_timeadd.gif.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/timeadd.gif"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-hdpi_ic_lock_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-hdpi/ic_lock_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-mdpi_ic_visibility_off_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-mdpi/ic_visibility_off_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_directv.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_directv.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_etb.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_etb.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-hdpi_ic_delete_forever_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-hdpi/ic_delete_forever_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_equis.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/equis.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xhdpi_ic_launcher.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-hdpi_ic_cloud_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-hdpi/ic_cloud_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/anim_translate.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/anim/translate.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_button_red.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/button_red.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_checkmark.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/checkmark.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xhdpi_ic_rate_review_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xhdpi/ic_rate_review_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_fondonegro.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/fondonegro.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_na.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_na.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_fragment_dialog_licenses.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/fragment_dialog_licenses.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_wifion.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/wifion.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxhdpi_ic_launcher.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-anydpi-v21_h_acnt.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-anydpi-v21/h_acnt.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxxhdpi_ic_bug_report_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxxhdpi/ic_bug_report_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_servers_status_item.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/servers_status_item.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-hdpi_ic_share_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-hdpi/ic_share_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_skip_white.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_skip_white.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_list_item_log_drawer.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/list_item_log_drawer.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/color_input_color.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/color/input_color.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_cargando_layout.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/cargando_layout.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_file_icon.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/file_icon.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_wakko_logo.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/wakko_logo.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_wom.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_wom.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xhdpi_ic_autorenew_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xhdpi/ic_autorenew_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_guatemala.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_guatemala.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxxhdpi_ic_person_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxxhdpi/ic_person_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxxhdpi_ic_cloud_off_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxxhdpi/ic_cloud_off_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxxhdpi_ic_exit_to_app_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxxhdpi/ic_exit_to_app_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxxhdpi_ic_tg.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-pngs-48:/drawable-xxxhdpi/ic_tg.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxhdpi_ic_group_white_48dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxhdpi/ic_group_white_48dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_code.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_code.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-anydpi-v21_keyss.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-anydpi-v21/keyss.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-hdpi_ic_cloud_off_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-hdpi/ic_cloud_off_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-anydpi-v24_ic_tg.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-pngs-48:/drawable-anydpi-v24/ic_tg.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-hdpi_ic_wkk.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-pngs-48:/drawable-hdpi/ic_wkk.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_cursor_color.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/cursor_color.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_grisrenovar1.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/grisrenovar1.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_wkk_bw2.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_wkk_bw2.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_custom_spinner_items.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/custom_spinner_items.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-hdpi_ic_tg.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-pngs-48:/drawable-hdpi/ic_tg.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_speedtest.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_speedtest.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_background_mrx.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/background_mrx.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_defaultimg.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/defaultimg.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ads_reloj.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ads_reloj.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_cloud.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_cloud.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xhdpi_ic_mode_edit_black_48dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xhdpi/ic_mode_edit_black_48dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_app_intro2.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/app_intro2.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/anim_success_bow_roate.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/anim/success_bow_roate.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_honduras.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_honduras.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ap.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ap.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-hdpi_ic_launcher.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_nubed.gif.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/nubed.gif"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_mexico.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_mexico.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-anydpi-v21_ic_rocket.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-anydpi-v21/ic_rocket.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_tigo.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_tigo.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_group.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_group.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_redondo2.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/redondo2.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxhdpi_ic_cloud_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxhdpi/ic_cloud_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_actualizar.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/actualizar.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_darksource.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/darksource.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-mdpi-v21_ic_wkk2.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-pngs-48:/drawable-mdpi-v21/ic_wkk2.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-mdpi_ic_event_note_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-mdpi/ic_event_note_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_up.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_up.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_wififull.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/wififull.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_folder_icon.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/folder_icon.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/font_fixedsys.ttf.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/font/fixedsys.ttf"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_background_gris.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/background_gris.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_notificacion.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_notificacion.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_abajo.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/abajo.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_down.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_down.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_activity_intro.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/activity_intro.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_activity_register.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-anydpi-v21_ic_wkk_bw2.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-anydpi-v21/ic_wkk_bw2.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/xml_app_preferences.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/xml/app_preferences.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-anydpi-v21_ic_gaming.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-anydpi-v21/ic_gaming.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_recargar.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/recargar.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_timer.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_timer.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-anydpi-v21_grisotro.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-anydpi-v21/grisotro.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_star.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/star.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_warning_sigh.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/warning_sigh.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxxhdpi_ic_delete_forever_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxxhdpi/ic_delete_forever_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxhdpi_ic_bug_report_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxhdpi/ic_bug_report_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_activity_servers.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/activity_servers.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-mdpi_ic_lock_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-mdpi/ic_lock_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_adapter_manager_custom_title.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/adapter_manager_custom_title.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_pref_dialog_number.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/pref_dialog_number.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-mdpi_ic_tg.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-pngs-48:/drawable-mdpi/ic_tg.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xhdpi_ic_group_black_48dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xhdpi/ic_group_black_48dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_medio.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/medio.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_back_icon.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/back_icon.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_erroranuncio.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/erroranuncio.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xhdpi_ic_delete_forever_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xhdpi/ic_delete_forever_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-mdpi_ic_wifi_tethering_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-mdpi/ic_wifi_tethering_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-anydpi-v21_background_rounded2.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-anydpi-v21/background_rounded2.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-mdpi_ic_exit_to_app_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-mdpi/ic_exit_to_app_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xhdpi_ic_share_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xhdpi/ic_share_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_app_intro5.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/app_intro5.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_folder.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_folder.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_settings.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_settings.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxhdpi_ic_delete_forever_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxhdpi/ic_delete_forever_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_kalley.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_kalley.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_activity_main_drawer.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/activity_main_drawer.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-anydpi-v21_ic_connecting.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-anydpi-v21/ic_connecting.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxxhdpi_ic_group_white_48dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxxhdpi/ic_group_white_48dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_usuario.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/usuario.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_delete_icon.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/delete_icon.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_list_item_manager.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/list_item_manager.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_activity_server_status.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/activity_server_status.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_button_green.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/button_green.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_file.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_file.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-anydpi-v24_ic_wkk.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-pngs-48:/drawable-anydpi-v24/ic_wkk.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_activity_about.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/activity_about.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_h_acnt2.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/h_acnt2.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_activity_login.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_app_intro4.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/app_intro4.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-anydpi-v21_ic_delete_forever_black_24dp.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-anydpi-v21/ic_delete_forever_black_24dp.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-hdpi_ic_visibility_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-hdpi/ic_visibility_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-mdpi_ic_visibility_off_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-mdpi/ic_visibility_off_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_avantel.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_avantel.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-hdpi_ic_event_note_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-hdpi/ic_event_note_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_wifi_desconectado.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/wifi_desconectado.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_activity_main.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-anydpi-v21_border4.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-anydpi-v21/border4.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_nuevo_icono.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/nuevo_icono.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_signaloff.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/signaloff.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxxhdpi_ic_lock_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxxhdpi/ic_lock_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_activity_reset_password.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/activity_reset_password.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xhdpi-v4_gris122.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xhdpi-v4/gris122.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ad.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ad.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_cnt.webp.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/cnt.webp"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxxhdpi_ic_mode_edit_black_48dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxxhdpi/ic_mode_edit_black_48dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xhdpi_ic_wifi_tethering_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xhdpi/ic_wifi_tethering_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_fondoclay.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/fondoclay.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_arrow_forward_white.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_arrow_forward_white.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-anydpi-v21_gris3.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-anydpi-v21/gris3.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxxhdpi_ic_event_note_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxxhdpi/ic_event_note_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-hdpi_ic_bug_report_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-hdpi/ic_bug_report_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xhdpi_ic_cloud_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xhdpi/ic_cloud_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-anydpi-v21_ic_stat_cloud_lightning.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-anydpi-v21/ic_stat_cloud_lightning.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/anim_modal_out.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/anim/modal_out.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_letras.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/letras.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_telegram.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/telegram.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xhdpi_ic_person_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xhdpi/ic_person_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_splash_screen_background.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/splash_screen_background.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-mdpi_ic_power_settings_new_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-mdpi/ic_power_settings_new_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_bolivia.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_bolivia.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-anydpi-v21_ic_stat_cloud_pouring.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-anydpi-v21/ic_stat_cloud_pouring.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxhdpi_ic_autorenew_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxhdpi/ic_autorenew_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ads_reloj1.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ads_reloj1.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xhdpi_ic_event_note_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xhdpi/ic_event_note_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-hdpi_ic_wifi_tethering_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-hdpi/ic_wifi_tethering_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-anydpi-v21_dialog_background.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-anydpi-v21/dialog_background.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xhdpi_ic_bug_report_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xhdpi/ic_bug_report_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-ldpi-v21_ic_wkk2.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-pngs-48:/drawable-ldpi-v21/ic_wkk2.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-anydpi-v21_ic_fb.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-anydpi-v21/ic_fb.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_fb.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_fb.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/color_innput_color.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/color/innput_color.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_nicaragua.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_nicaragua.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_movistar.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_movistar.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_email2.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/email2.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-hdpi-v21_ic_wkk2.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-pngs-48:/drawable-hdpi-v21/ic_wkk2.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-hdpi_ic_person_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-hdpi/ic_person_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_wifi_conectado.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/wifi_conectado.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-hdpi_ic_rate_review_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-hdpi/ic_rate_review_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_cancel_icon.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/cancel_icon.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxxhdpi-v4_grismate.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxxhdpi-v4/grismate.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxxhdpi-v4_gris4.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxxhdpi-v4/gris4.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-anydpi-v21_ic_lock_black_24dp.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-anydpi-v21/ic_lock_black_24dp.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxhdpi_ic_event_note_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxhdpi/ic_event_note_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_activity_config_export.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/activity_config_export.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-anydpi-v21_ic_error_outline_black_24dp.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-anydpi-v21/ic_error_outline_black_24dp.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxxhdpi_ic_rate_review_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxxhdpi/ic_rate_review_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxhdpi_ic_wkk.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-pngs-48:/drawable-xxhdpi/ic_wkk.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_userpass.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/userpass.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_google.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/google.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-anydpi-v21_ic_shield.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-anydpi-v21/ic_shield.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_bg_spiner.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/bg_spiner.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_renovar_acceso.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/renovar_acceso.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/xml_network_security_config.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/xml/network_security_config.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_activity_inicio.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/activity_inicio.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-mdpi_ic_group_white_48dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-mdpi/ic_group_white_48dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-anydpi-v21_ic_cloud_off_black_24dp.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-anydpi-v21/ic_cloud_off_black_24dp.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/xml_sshtunnel_preferences.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/xml/sshtunnel_preferences.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxhdpi_ic_share_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxhdpi/ic_share_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_wifioff.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/wifioff.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxxhdpi_ic_error_outline_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxxhdpi/ic_error_outline_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_spinner_item.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/spinner_item.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_peru.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_peru.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/menu_logs_menu.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/menu/logs_menu.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/anim_error_x_in.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/anim/error_x_in.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_flash.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_flash.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-mdpi_ic_mode_edit_black_48dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-mdpi/ic_mode_edit_black_48dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_activity_config_import.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/activity_config_import.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_layout_server_status.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/layout_server_status.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_no_actualizacion.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/no_actualizacion.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-anydpi-v21_ic_event_note_black_24dp.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-anydpi-v21/ic_event_note_black_24dp.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxhdpi-v21_ic_wkk2.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-pngs-48:/drawable-xxhdpi-v21/ic_wkk2.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-anydpi-v21_xgame.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-anydpi-v21/xgame.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-mdpi_ic_event_note_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-mdpi/ic_event_note_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-mdpi_ic_rate_review_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-mdpi/ic_rate_review_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_buscando_actualizacion.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/buscando_actualizacion.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xhdpi_ic_wifi_tethering_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xhdpi/ic_wifi_tethering_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/anim_success_mask_layout.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/anim/success_mask_layout.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/menu_navigation_menu.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/menu/navigation_menu.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxxhdpi_ic_cloud_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxxhdpi/ic_cloud_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_layout_reset_password.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/layout_reset_password.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_vince9.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/vince9.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/raw_servers_loading.json.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/raw/servers_loading.json"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-hdpi_ic_exit_to_app_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-hdpi/ic_exit_to_app_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-mdpi_ic_group_black_48dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-mdpi/ic_group_black_48dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-hdpi_ic_autorenew_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-hdpi/ic_autorenew_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-anydpi-v21_netflix.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-anydpi-v21/netflix.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxxhdpi_ic_bug_report_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxxhdpi/ic_bug_report_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_button_blue.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/button_blue.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_customserver.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/customserver.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxhdpi_ic_cloud_off_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxhdpi/ic_cloud_off_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xhdpi-v21_ic_wkk2.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-pngs-48:/drawable-xhdpi-v21/ic_wkk2.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/anim_move_up.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/anim/move_up.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_err1.webp.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/err1.webp"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxxhdpi_ic_person_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxxhdpi/ic_person_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxhdpi_ic_person_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxhdpi/ic_person_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xhdpi_ic_mode_edit_white_48dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xhdpi/ic_mode_edit_white_48dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xhdpi_ic_person_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xhdpi/ic_person_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_activity_home.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/activity_home.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_success_bow.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/success_bow.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_cloud_download.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_cloud_download.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_box_gradient.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/box_gradient.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_wifi.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_wifi.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_fondoappdisconected.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/fondoappdisconected.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-anydpi-v21_ic_power_settings_new_black_24dp.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-anydpi-v21/ic_power_settings_new_black_24dp.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-mdpi_ic_description_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-mdpi/ic_description_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxxhdpi_ic_wkk.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-pngs-48:/drawable-xxxhdpi/ic_wkk.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_success_circle.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/success_circle.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_activity_tutoriales.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/activity_tutoriales.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-mdpi_ic_delete_forever_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-mdpi/ic_delete_forever_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-hdpi_ic_visibility_off_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-hdpi/ic_visibility_off_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxhdpi_ic_wifi_tethering_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxhdpi/ic_wifi_tethering_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxhdpi_ic_share_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxhdpi/ic_share_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-anydpi-v21_torrent.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-anydpi-v21/torrent.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xhdpi_ic_tg.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-pngs-48:/drawable-xhdpi/ic_tg.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_relojads.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/relojads.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_dialog_background.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/dialog_background.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_virgin.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_virgin.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxhdpi_ic_delete_forever_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxhdpi/ic_delete_forever_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_dos_horas.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/dos_horas.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-mdpi_ic_autorenew_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-mdpi/ic_autorenew_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-mdpi_ic_share_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-mdpi/ic_share_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/color_text_color.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/color/text_color.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_adapter_manager_list.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/adapter_manager_list.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxhdpi_ic_group_black_48dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxhdpi/ic_group_black_48dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-anydpi-v21_ic_wkk_bw1.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-anydpi-v21/ic_wkk_bw1.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxhdpi_ic_event_note_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxhdpi/ic_event_note_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_wifi_gif.gif.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/wifi_gif.gif"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_spinnergris.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/spinnergris.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxhdpi_ic_bug_report_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxhdpi/ic_bug_report_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_err.webp.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/err.webp"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/menu_main_menu.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/menu/main_menu.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_emailenviado.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/emailenviado.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_nubenull.gif.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/nubenull.gif"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxxhdpi_ic_wifi_tethering_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxxhdpi/ic_wifi_tethering_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_timer2.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_timer2.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_item.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/item.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_renovarbg.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/renovarbg.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-anydpi-v21_voip.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-anydpi-v21/voip.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_nueva_actualizacion.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/nueva_actualizacion.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/menu_servers_menu.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/menu/servers_menu.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_grisoscuro.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/grisoscuro.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxxhdpi-v4_grisspinner.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxxhdpi-v4/grisspinner.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_edit_icon.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/edit_icon.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xhdpi_ic_cloud_off_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xhdpi/ic_cloud_off_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-anydpi-v21_ic_wifi_tethering_black_24dp.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-anydpi-v21/ic_wifi_tethering_black_24dp.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_gris2.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/gris2.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_error_center_x.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/error_center_x.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_grisrenovar.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/grisrenovar.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_wkk_bw1.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_wkk_bw1.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxhdpi_ic_rate_review_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxhdpi/ic_rate_review_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_background_rounded3.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/background_rounded3.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_upload.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/upload.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxhdpi_ic_lock_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxhdpi/ic_lock_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_logo5.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/logo5.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-hdpi_ic_share_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-hdpi/ic_share_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-hdpi_ic_delete_forever_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-hdpi/ic_delete_forever_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_pirate.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/pirate.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-mdpi_ic_wifi_tethering_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-mdpi/ic_wifi_tethering_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_tweaks.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/tweaks.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_activity_config.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/activity_config.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-hdpi_ic_power_settings_new_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-hdpi/ic_power_settings_new_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xhdpi_ic_lock_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xhdpi/ic_lock_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-anydpi-v21_ic_person_black_24dp.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-anydpi-v21/ic_person_black_24dp.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxxhdpi-v4_grismate2.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxxhdpi-v4/grismate2.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_redondo1.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/redondo1.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-anydpi-v21_gris1.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-anydpi-v21/gris1.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_banner.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/banner.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-hdpi_ic_person_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-hdpi/ic_person_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-mdpi_ic_person_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-mdpi/ic_person_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxhdpi_ic_tg.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-pngs-48:/drawable-xxhdpi/ic_tg.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_operadores.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/operadores.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xhdpi-v4_gris123.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xhdpi-v4/gris123.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxxhdpi_ic_share_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxxhdpi/ic_share_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-hdpi_ic_error_outline_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-hdpi/ic_error_outline_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-ldpi_ic_tg.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-pngs-48:/drawable-ldpi/ic_tg.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_toast.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/toast.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-hdpi_ic_group_black_48dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-hdpi/ic_group_black_48dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_alert_dialog.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/alert_dialog.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-anydpi-v21_ic_bug_report_black_24dp.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-anydpi-v21/ic_bug_report_black_24dp.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_logooscuro.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/logooscuro.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_colombia.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_colombia.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xhdpi_ic_share_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xhdpi/ic_share_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xhdpi_ic_event_note_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xhdpi/ic_event_note_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxxhdpi_ic_autorenew_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxxhdpi/ic_autorenew_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_activity_wifi.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/activity_wifi.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-hdpi_ic_lock_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-hdpi/ic_lock_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-anydpi-v21_h_spin_shp1.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-anydpi-v21/h_spin_shp1.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_app_intro3.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/app_intro3.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_divider_white.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/divider_white.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxxhdpi-v4_servers.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxxhdpi-v4/servers.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxhdpi_ic_mode_edit_black_48dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxhdpi/ic_mode_edit_black_48dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/raw_pdnsd_local.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/raw/pdnsd_local"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_customserver.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_customserver.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-hdpi_ic_bug_report_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-hdpi/ic_bug_report_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_fragment_proxy_remote.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/fragment_proxy_remote.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxxhdpi_ic_event_note_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxxhdpi/ic_event_note_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xhdpi_ic_bug_report_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xhdpi/ic_bug_report_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-mdpi_ic_cloud_off_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-mdpi/ic_cloud_off_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_arrow_back_white.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_arrow_back_white.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_splash_screen.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/splash_screen.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_logooff.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/logooff.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxxhdpi-v4_ic_tutoriales.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxxhdpi-v4/ic_tutoriales.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-ldpi_ic_wkk.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-pngs-48:/drawable-ldpi/ic_wkk.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_background_rounded1.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/background_rounded1.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_btnapagado.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/btnapagado.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-mdpi_ic_share_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-mdpi/ic_share_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_custom_server.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/custom_server.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-mdpi_ic_error_outline_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-mdpi/ic_error_outline_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-hdpi_ic_wifi_tethering_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-hdpi/ic_wifi_tethering_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_servers_item.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/servers_item.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_appfondo.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/appfondo.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_linea.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/linea.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-anydpi-v21_ic_rate_review_black_24dp.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-anydpi-v21/ic_rate_review_black_24dp.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_sinwifi.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/sinwifi.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/font_ubuntur.ttf.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/font/ubuntur.ttf"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-mdpi_ic_bug_report_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-mdpi/ic_bug_report_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxxhdpi-v4_gris12.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxxhdpi-v4/gris12.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-anydpi-v21_ic_share_black_24dp.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-anydpi-v21/ic_share_black_24dp.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_errorupdate.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/errorupdate.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-anydpi-v21_ic_visibility_off_black_24dp.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-anydpi-v21/ic_visibility_off_black_24dp.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-mdpi_ic_delete_forever_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-mdpi/ic_delete_forever_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/anim_error_frame_in.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/anim/error_frame_in.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xhdpi_ic_rate_review_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xhdpi/ic_rate_review_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_blue_button_background.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/blue_button_background.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_exito.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_exito.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-mdpi_ic_cloud_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-mdpi/ic_cloud_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-hdpi_ic_rate_review_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-hdpi/ic_rate_review_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xhdpi-v4_blanco.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xhdpi-v4/blanco.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-mdpi_ic_launcher.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxxhdpi-v4_gris11.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxxhdpi-v4/gris11.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xhdpi_ic_lock_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xhdpi/ic_lock_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxxhdpi_ic_description_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxxhdpi/ic_description_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/anim_rotateimage.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/anim/rotateimage.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxhdpi_ic_description_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxhdpi/ic_description_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_toolbar_main.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/toolbar_main.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_divider.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/divider.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxxhdpi-v21_ic_wkk2.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-pngs-48:/drawable-xxxhdpi-v21/ic_wkk2.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_down.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/down.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_gris.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/gris.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxhdpi_ic_error_outline_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxhdpi/ic_error_outline_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_red_button_background.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/red_button_background.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-hdpi_ic_description_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-hdpi/ic_description_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_background_rounded2.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/background_rounded2.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_anunciorecompensa.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/anunciorecompensa.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_developer_mode.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_developer_mode.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-anydpi-v24_ic_wkk2.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-pngs-48:/drawable-anydpi-v24/ic_wkk2.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-anydpi-v21_ic_cloud_black_24dp.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-anydpi-v21/ic_cloud_black_24dp.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxhdpi_ic_mode_edit_white_48dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxhdpi/ic_mode_edit_white_48dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-mdpi_ic_rate_review_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-mdpi/ic_rate_review_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_clear_icon.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/clear_icon.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_error.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_error.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxhdpi_ic_exit_to_app_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxhdpi/ic_exit_to_app_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_launcher.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_launcher.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-anydpi-v21_h_pass.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-anydpi-v21/h_pass.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-hdpi_ic_mode_edit_black_48dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-hdpi/ic_mode_edit_black_48dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxxhdpi_ic_group_black_48dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxxhdpi/ic_group_black_48dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-mdpi_ic_mode_edit_white_48dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-mdpi/ic_mode_edit_white_48dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_stroke.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/stroke.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_logo4.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/logo4.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-anydpi-v21_ic_exit_to_app_black_24dp.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-anydpi-v21/ic_exit_to_app_black_24dp.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_layout_checkbox1.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/layout_checkbox1.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_payload_generator.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/payload_generator.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_gato.gif.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/gato.gif"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xhdpi_ic_group_white_48dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xhdpi/ic_group_white_48dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_email.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/email.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-hdpi_ic_group_white_48dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-hdpi/ic_group_white_48dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_notif.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/notif.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_app_intro1.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/app_intro1.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_btnprendido.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/btnprendido.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_clay_splash.gif.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/clay_splash.gif"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxxhdpi_ic_delete_forever_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxxhdpi/ic_delete_forever_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_signal.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/signal.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-anydpi-v21_ic_visibility_black_24dp.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-anydpi-v21/ic_visibility_black_24dp.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxxhdpi_ic_share_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxxhdpi/ic_share_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-mdpi_ic_lock_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-mdpi/ic_lock_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxxhdpi_ic_lock_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxxhdpi/ic_lock_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xhdpi_ic_error_outline_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xhdpi/ic_error_outline_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-mdpi_ic_person_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-mdpi/ic_person_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_activity_logs.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/activity_logs.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxhdpi_ic_wifi_tethering_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxhdpi/ic_wifi_tethering_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-hdpi_ic_visibility_off_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-hdpi/ic_visibility_off_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xhdpi_ic_wkk.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-pngs-48:/drawable-xhdpi/ic_wkk.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_play.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/play.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_custom_setup.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/custom_setup.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_logonav.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/logonav.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_servidor.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/servidor.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-anydpi-v21_ic_autorenew_black_24dp.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-anydpi-v21/ic_autorenew_black_24dp.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xxhdpi_ic_person_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xxhdpi/ic_person_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-hdpi_ic_visibility_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-hdpi/ic_visibility_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/xml_advanced_settings_preference.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/xml/advanced_settings_preference.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_wifino.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/wifino.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_claro.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_claro.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xhdpi_ic_exit_to_app_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xhdpi/ic_exit_to_app_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-mdpi_ic_visibility_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-mdpi/ic_visibility_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-xhdpi_ic_delete_forever_white_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-xhdpi/ic_delete_forever_white_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_ic_salvador.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/ic_salvador.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_logo3.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/logo3.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/layout_activity_splash_screen.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/activity_splash_screen.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable-hdpi_ic_event_note_black_24dp.png.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable-hdpi/ic_event_note_black_24dp.png"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_error_circle.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/error_circle.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-merged_res-53:/drawable_warning_circle.xml.flat",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/drawable/warning_circle.xml"
+    }
+]

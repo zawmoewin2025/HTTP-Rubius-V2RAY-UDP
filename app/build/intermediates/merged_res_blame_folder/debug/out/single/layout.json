@@ -1,0 +1,230 @@
+[
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/renovar_acceso.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/renovar_acceso.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/launchvpn.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/launchvpn.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/toast.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/toast.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/activity_reset_password.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/activity_reset_password.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/wifi_desconectado.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/wifi_desconectado.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/custom_setup.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/custom_setup.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/emailenviado.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/emailenviado.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/pref_dialog_number.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/pref_dialog_number.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/notif.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/notif.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/list_item_manager.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/list_item_manager.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/activity_logs.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/activity_logs.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/activity_server_status.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/activity_server_status.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/toolbar_main.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/toolbar_main.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/activity_config_import.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/activity_config_import.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/list_item_log_drawer.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/list_item_log_drawer.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/activity_wifi.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/activity_wifi.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/no_actualizacion.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/no_actualizacion.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/fragment_proxy_remote.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/fragment_proxy_remote.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/activity_inicio.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/activity_inicio.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/activity_config.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/activity_config.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/dos_horas.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/dos_horas.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/activity_about.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/activity_about.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/erroranuncio.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/erroranuncio.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/activity_config_export.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/activity_config_export.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/payload_generator.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/payload_generator.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/activity_main_drawer.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/activity_main_drawer.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/custom_spinner_items.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/custom_spinner_items.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/layout_server_status.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/layout_server_status.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/servers_status_item.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/servers_status_item.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/spinner_item.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/spinner_item.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/activity_tutoriales.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/activity_tutoriales.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/servers_item.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/servers_item.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/userpass.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/userpass.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/anunciorecompensa.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/anunciorecompensa.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/adapter_manager_list.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/adapter_manager_list.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/adapter_manager_custom_title.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/adapter_manager_custom_title.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/activity_home.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/activity_home.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/layout_checkbox1.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/layout_checkbox1.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/activity_register.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/custom_server.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/custom_server.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/item.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/item.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/pref_dialog_edittext_fix.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/pref_dialog_edittext_fix.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/wifi_conectado.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/wifi_conectado.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/activity_servers.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/activity_servers.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/fragment_dialog_licenses.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/fragment_dialog_licenses.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/nueva_actualizacion.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/nueva_actualizacion.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/activity_intro.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/activity_intro.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/simple_spinner_dropdown.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/simple_spinner_dropdown.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/cargando_layout.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/cargando_layout.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/layout_reset_password.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/layout_reset_password.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/activity_splash_screen.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/activity_splash_screen.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/activity_main.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/activity_login.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/buscando_actualizacion.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/buscando_actualizacion.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/nav_header.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/nav_header.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/alert_dialog.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/alert_dialog.xml"
+    },
+    {
+        "merged": "com.netfreemexico.netfreemx.app-mergeDebugResources-52:/layout/errorupdate.xml",
+        "source": "com.netfreemexico.netfreemx.app-main-55:/layout/errorupdate.xml"
+    }
+]

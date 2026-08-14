@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:id="@+id/main_layout"
+    android:background="@color/blue"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_weight="10.0">
+    
+    <LinearLayout
+        android:orientation="vertical"
+        android:background="#00000000"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        
+        <TextView
+            android:textSize="27sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFFFF"
+            android:gravity="center"
+            android:layout_gravity="center"
+            android:paddingLeft="32dp"
+            android:paddingRight="29dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="50dp"
+            android:layout_marginBottom="30dp"
+            android:text="COMPARTIR WIFI" />
+        
+        <LinearLayout
+            android:gravity="center"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="5.0">
+            
+            <pl.droidsonroids.gif.GifImageView
+                android:layout_gravity="center"
+                android:paddingLeft="16dp"
+                android:paddingRight="16dp"
+                android:layout_width="200dp"
+                android:layout_height="wrap_content"
+                android:src="@drawable/wifi_gif" />
+            
+        </LinearLayout>
+        
+        <TextView
+            android:textSize="14dp"
+            android:textColor="#FFFFFFFF"
+            android:gravity="center"
+            android:layout_gravity="center"
+            android:paddingLeft="64dp"
+            android:paddingRight="64dp"
+            android:layout_width="wrap_content"
+            android:layout_height="0dp"
+            android:layout_marginTop="20dp"
+            android:text="Con esta aplicación VPN podras Activar el wifi-Shared y compartirle Internet a tus amigos y/o Familiares."
+            android:layout_weight="2.0" />
+        
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="62dp" />
+        
+    </LinearLayout>
+    
+</LinearLayout>

@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.netfreemexico.netfreemx">
+    <!-- - Permissions -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        tools:ignore="ScopedStorage" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+       <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+	<uses-permission android:name="android.permission.POWER_SERVICE" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <application
+        android:name="com.netfreemexico.netfreemx.NetFreeMXApp"
+        android:allowBackup="true"
+        android:hardwareAccelerated="true"
+        android:icon="@drawable/ic_launcher"
+        tools:replace="android:icon"
+        android:label="@string/app_name"
+        android:resizeableActivity="true"
+        
+        android:theme="@style/AppTheme">
+        <activity
+            android:name="com.netfreemexico.netfreemx.ServerStatusActivity"
+            android:exported="false"
+            android:screenOrientation="portrait">
+        </activity>
+        <activity 
+            android:name="com.netfreemexico.netfreemx.IntroActivity"
+            android:label="My Custom AppIntro" 
+            android:screenOrientation="portrait"/>
+
+        <activity
+            android:name="com.netfreemexico.netfreemx.TutorialesActivity"
+            android:exported="false"
+            android:screenOrientation="portrait">
+        </activity>
+
+        <!-- - Activities -->
+        <activity
+            android:name="com.netfreemexico.netfreemx.LauncherActivity"
+            android:exported="true"
+            android:theme="@style/SplashScreenTheme"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.netfreemexico.netfreemx.NetFreeMXMainActivity"
+            android:label="@string/app_name" 
+            android:screenOrientation="portrait"/>
+        
+        <activity
+            android:name="com.netfreemexico.netfreemx.servers.ServersActivity"
+			android:parentActivityName="com.netfreemexico.netfreemx.NetFreeMXMainActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name=".activities.ConfigGeralActivity"
+            android:label="@string/settings"
+            android:parentActivityName="com.netfreemexico.netfreemx.NetFreeMXMainActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.netfreemexico.netfreemx.activities.ConfigImportFileActivity"
+            android:exported="true"
+            android:grantUriPermissions="true"
+            android:label="@string/settings_import"
+            android:parentActivityName="com.netfreemexico.netfreemx.NetFreeMXMainActivity"
+            android:screenOrientation="portrait">
+            <intent-filter tools:ignore="AppLinkUrlError">
+                <action android:name="android.intent.action.VIEW" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+            </intent-filter>
+        </activity>
+        
+        
+       	<service
+			android:name="com.netfreemexico.sshservice.v2.V2Proxy"
+			android:exported="false"
+			android:label="@string/app_name"
+			android:process=":RunSoLibV2RayDaemon" />
+
+		<service
+			android:name="com.netfreemexico.sshservice.v2.V2Service"
+			android:exported="false"
+			android:label="@string/app_name"
+			android:permission="android.permission.BIND_VPN_SERVICE"
+			android:process=":RunSoLibV2RayDaemon">
+			<intent-filter>
+				<action android:name="android.net.VpnService" />
+			</intent-filter>
+			<meta-data
+				android:name="android.net.VpnService.SUPPORTS_ALWAYS_ON"
+				android:value="true" />
+		</service>
+        
+        
+        <activity
+            
+            android:name="com.netfreemexico.netfreemx.activities.ConfigExportFileActivity"
+            android:label="@string/settings_export"
+            android:parentActivityName="com.netfreemexico.netfreemx.NetFreeMXMainActivity" />
+        <activity
+            android:name="com.netfreemexico.netfreemx.activities.AboutActivity"
+            android:label="@string/about"
+            android:parentActivityName="com.netfreemexico.netfreemx.NetFreeMXMainActivity" 
+            android:screenOrientation="portrait"/>
+        <activity android:name=".ExceptionActivity" /> <!-- - Meta Data -->
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="ca-app-pub-6423236619605292~9414060594" />
+        <meta-data
+            android:name="com.google.android.gms.ads.AD_MANAGER_APP"
+            android:value="true" />
+        <meta-data
+			android:name="com.google.firebase.messaging.default_notification_icon"
+			android:resource="@drawable/ic_wkk" />
+        <meta-data
+            android:name="com.google.firebase.messaging.default_notification_color"
+            android:resource="@color/colorPrimary" /> <!-- corrige bug em Android 9 -->
+        <uses-library
+            android:name="org.apache.http.legacy"
+            android:required="false" />
+
+        <activity android:name="com.netfreemexico.sshservice.LaunchVpn"
+			android:autoRemoveFromRecents="true"
+            android:excludeFromRecents="true"
+			android:exported="true"
+            android:taskAffinity="com.netfreemexico.sshservice.LaunchVPN"
+			android:theme="@style/AppThemeLogin" 
+			android:label="@string/app_name">
+			<intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.netfreemexico.sshservice.util.DummyActivity"
+            android:allowTaskReparenting="true"
+            android:alwaysRetainTaskState="false"
+            android:clearTaskOnLaunch="true"
+            android:enabled="true"
+            android:excludeFromRecents="true"
+            android:finishOnTaskLaunch="true"
+            android:noHistory="true"
+            android:stateNotNeeded="true"
+            android:theme="@android:style/Theme.Translucent" />
+        <receiver android:exported="true"
+			android:name="com.netfreemexico.sshservice.MainReceiver">
+			<intent-filter>
+				<action
+					android:name="com.netfreemexico.sshservice.MainReceiver.ACTION_SERVICE_STOP">
+				</action>
+				<action
+					android:name="com.netfreemexico.sshservice.MainReceiver.ACTION_SERVICE_RESTART">
+				</action>
+			</intent-filter>
+		</receiver>
+		
+		<!--- Services -->
+		<service android:label="NetFree MX"
+			android:name="com.netfreemexico.sshservice.tunnel.vpn.TunnelVpnService"
+			android:exported="false"
+			android:enabled="true"
+			android:permission="android.permission.BIND_VPN_SERVICE">
+			<intent-filter>
+				<action android:name="android.net.VpnService"/>
+			</intent-filter>
+		</service>
+        
+        <service android:name="me.dawson.proxyserver.ui.ProxyService"/>
+        
+        <service
+            android:name="com.netfreemexico.netfreemx.receiver.NotificationReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+		
+		<service android:label="NetFree MX Service"
+			android:name="com.netfreemexico.sshservice.NetFreeMXService"
+			android:stopWithTask="false"
+			android:exported="false">
+		</service>
+        
+        <service android:name="com.netfreemexico.sshservice.NetSpeedNotification"/>
+        <activity
+            android:name="com.NetFreeMX.compatstyle.NotImplemented"
+        />
+        <activity
+            android:name="me.dawson.proxyserver.ui.ProxySettings"
+            android:label="Compartir Internet"
+			android:parentActivityName="com.netfreemexico.netfreemx.NetFreeMXMainActivity"
+            android:screenOrientation="portrait"/>
+    </application>
+
+</manifest>

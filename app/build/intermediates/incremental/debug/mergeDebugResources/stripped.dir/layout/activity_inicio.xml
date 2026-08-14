@@ -1,0 +1,419 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:ads="http://schemas.android.com/apk/res-auto"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="@drawable/appfondo"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    
+    <LinearLayout
+        android:gravity="center"
+        android:orientation="vertical"
+        android:id="@+id/carga"
+        android:background="#FF000000"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        
+        <ImageView
+            android:id="@+id/splash_gif"
+            android:layout_width="130dp"
+            android:layout_height="130dp"
+            android:src="@drawable/gato" />
+        
+    </LinearLayout>
+    
+    <LinearLayout
+        android:orientation="vertical"
+        android:id="@+id/login"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+            
+            <LinearLayout
+                android:gravity="bottom|center"
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1.0">
+                
+                <pl.droidsonroids.gif.GifImageView
+                    android:layout_width="100dp"
+                    android:layout_height="100dp"
+                    android:src="@drawable/gato" />
+                
+                <LinearLayout
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+                    
+                    <TextView
+                        android:textSize="25dp"
+                        android:textStyle="bold|italic"
+                        android:textColor="#FF09C500"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="10dp"
+                        android:text="NetFree " />
+                    
+                    <TextView
+                        android:textSize="25dp"
+                        android:textStyle="bold|italic"
+                        android:textColor="#FFFFFFFF"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="10dp"
+                        android:text="MX " />
+                    
+                </LinearLayout>
+                
+            </LinearLayout>
+            
+            <LinearLayout
+                android:gravity="center|top"
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1.0"
+                android:paddingStart="30dp"
+                android:paddingEnd="30dp">
+                
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:background="@drawable/gris11"
+                    android:padding="15dp"
+                    android:paddingBottom="20dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+                    
+                    <LinearLayout
+                        android:gravity="center"
+                        android:layout_width="match_parent"
+                        android:layout_height="50dp">
+                        
+                        <LinearLayout
+                            android:gravity="center"
+                            android:id="@+id/btnGoogle"
+                            android:background="@drawable/gris122"
+                            android:paddingTop="5dp"
+                            android:paddingBottom="5dp"
+                            android:layout_width="match_parent"
+                            android:layout_height="50dp"
+                            android:paddingStart="10dp"
+                            android:paddingEnd="10dp">
+                            
+                            <ImageView
+                                android:background="@drawable/google"
+                                android:layout_width="30dp"
+                                android:layout_height="30dp" />
+                            
+                            <TextView
+                                android:textSize="15dp"
+                                android:textStyle="italic"
+                                android:textColor="#FF000000"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Iniciar con Google "
+                                android:paddingStart="5dp"
+                                android:paddingEnd="5dp" />
+                            
+                        </LinearLayout>
+                        
+                    </LinearLayout>
+                    
+                    <RelativeLayout
+                        android:gravity="center"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:paddingStart="20dp"
+                        android:paddingEnd="20dp">
+                        
+                        <ImageView
+                            android:background="@drawable/gris3"
+                            android:layout_width="match_parent"
+                            android:layout_height="0.5dp"
+                            android:layout_marginTop="6dp"
+                            android:layout_marginBottom="2dp"
+                            android:paddingStart="10dp"
+                            android:paddingEnd="10dp"
+                            app:tint="#FF09C500" />
+                        
+                        <LinearLayout
+                            android:gravity="center"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:paddingStart="10dp"
+                            android:paddingEnd="10dp">
+                            
+                            <LinearLayout
+                                android:background="@drawable/gris11"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:paddingStart="2dp"
+                                android:paddingEnd="2dp">
+                                
+                                <TextView
+                                    android:textSize="10dp"
+                                    android:textColor="#FF09C500"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="1dp"
+                                    android:text="O"
+                                    android:paddingStart="5dp"
+                                    android:paddingEnd="5dp" />
+                                
+                            </LinearLayout>
+                            
+                        </LinearLayout>
+                        
+                    </RelativeLayout>
+                    
+                    <LinearLayout
+                        android:gravity="center"
+                        android:layout_width="match_parent"
+                        android:layout_height="50dp"
+                        android:layout_marginTop="10dp">
+                        
+                        <LinearLayout
+                            android:gravity="center"
+                            android:id="@+id/btnEmail"
+                            android:background="@drawable/gris123"
+                            android:paddingTop="5dp"
+                            android:paddingBottom="5dp"
+                            android:layout_width="match_parent"
+                            android:layout_height="50dp"
+                            android:paddingStart="10dp"
+                            android:paddingEnd="10dp">
+                            
+                            <ImageView
+                                android:background="@drawable/email2"
+                                android:layout_width="30dp"
+                                android:layout_height="30dp"
+                                app:tint="#FF000000" />
+                            
+                            <TextView
+                                android:textSize="15dp"
+                                android:textStyle="italic"
+                                android:textColor="#FF000000"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Iniciar con Correo "
+                                android:paddingStart="5dp"
+                                android:paddingEnd="5dp" />
+                            
+                        </LinearLayout>
+                        
+                    </LinearLayout>
+                    
+                    <Button
+                        android:textSize="12dp"
+                        android:textStyle="bold|italic"
+                        android:textColor="#FF000000"
+                        android:gravity="center"
+                        android:layout_gravity="center"
+                        android:id="@+id/btnCorreo"
+                        android:background="@drawable/gris3"
+                        android:visibility="gone"
+                        android:clickable="true"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginBottom="2dp"
+                        android:text="INICIAR CON CORREO"
+                        app:cornerRadius="5dp" />
+                    
+                </LinearLayout>
+                
+            </LinearLayout>
+            
+            <LinearLayout
+                android:gravity="center|top"
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:paddingStart="30dp"
+                android:paddingEnd="30dp">
+                
+                <TextView
+                    android:textSize="11dp"
+                    android:textStyle="bold"
+                    android:textColor="#FFBEBEBE"
+                    android:id="@+id/config_version_app_info"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Versión" />
+                
+                <TextView
+                    android:textColor="#FF5D5D5D"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="5dp"
+                    android:text="©NetFree Mexico 2023"
+                    android:paddingStart="5dp"
+                    android:paddingEnd="5dp" />
+                
+            </LinearLayout>
+            
+        </LinearLayout>
+        
+    </LinearLayout>
+    
+    <LinearLayout
+        android:gravity="center"
+        android:orientation="vertical"
+        android:id="@+id/progressBar1"
+        android:background="@drawable/appfondo"
+        android:visibility="visible"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="0dp">//poner visible
+        
+        <pl.droidsonroids.gif.GifImageView
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:src="@drawable/gato" />
+        
+        <ProgressBar
+            android:layout_gravity="center"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp" />
+        
+        <TextView
+            android:textSize="20dp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFFFF"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Comprobando Conexión" />
+        
+        <TextView
+            android:textStyle="bold"
+            android:textColor="#FFFFFFFF"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:text="esta comprobacion se hara una unica vez." />
+        
+        <TextView
+            android:textStyle="bold"
+            android:textColor="#FFFFFFFF"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Por favor Espere..." />
+        
+    </LinearLayout>
+    
+    <LinearLayout
+        android:gravity="center"
+        android:orientation="vertical"
+        android:id="@+id/nointernetLayout"
+        android:background="@drawable/appfondo"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        
+        <ImageView
+            android:layout_width="180dp"
+            android:layout_height="200dp"
+            android:src="@drawable/logooff" />
+        
+        <TextView
+            android:textSize="40dp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFFFF"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="40dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginRight="40dp"
+            android:text="OPPS"
+            android:textAlignment="center" />
+        
+        <TextView
+            android:textSize="15dp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFFFF"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="40dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginRight="40dp"
+            android:text="Sin conecxión a internet, Verifica tu conexión e intentalo de nuevo"
+            android:textAlignment="center" />
+        
+        <LinearLayout
+            android:gravity="bottom|center"
+            android:visibility="visible"
+            android:layout_width="match_parent"
+            android:layout_height="300dp">
+            
+            <Button
+                android:id="@+id/reloadid"
+                android:background="@drawable/gris1"
+                android:padding="20dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="30dp"
+                android:text="Recargar" />
+            
+        </LinearLayout>
+        
+    </LinearLayout>
+    
+    <LinearLayout
+        android:gravity="center"
+        android:id="@+id/cargandoinicio"
+        android:background="@drawable/gris"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">//poner gone        
+         
+        <RelativeLayout
+            android:gravity="center"
+            android:background="@drawable/gris"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+            
+            <ProgressBar
+                android:layout_gravity="center"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp" />
+            
+            <TextView
+                android:gravity="center"
+                android:textSize="15dp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFFFF"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="40dp"
+                android:layout_marginTop="70dp"
+                android:layout_marginRight="40dp"
+                android:text="iniciando por favor espera"
+                android:textAlignment="center" />
+            
+        </RelativeLayout>
+        
+    </LinearLayout>
+    
+    <WebView
+        android:id="@+id/webview01"
+        android:background="#FF212D2E"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="0dp" />
+    
+</RelativeLayout>

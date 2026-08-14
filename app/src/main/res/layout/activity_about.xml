@@ -1,0 +1,452 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:orientation="vertical"
+	android:background="@drawable/appfondo"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent">
+
+	<com.doctoror.particlesdrawable.ParticlesView
+		xmlns:app="http://schemas.android.com/apk/res-auto"
+		android:layout_width="match_parent"
+		android:layout_height="match_parent"
+		app:dotColor="#FF9E00FF"
+		app:frameDelayMillis="10"
+		app:lineColor="#FF9E00FF"
+		app:lineDistance="86dp"
+		app:lineThickness="1dp"
+		app:maxDotRadius="3dp"
+		app:minDotRadius="1dp"
+		app:numDots="60"
+		app:stepMultiplier="1.0"/>
+
+	<include
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		layout="@layout/toolbar_main"/>
+
+	<ScrollView
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_marginTop="55dp">
+
+		<LinearLayout
+			android:orientation="vertical"
+			android:padding="10dp"
+			android:layout_width="match_parent"
+			android:layout_height="match_parent">
+
+			<RelativeLayout
+				android:orientation="horizontal"
+				android:padding="0dp"
+				android:layout_width="match_parent"
+				android:layout_height="match_parent"
+				android:layout_marginTop="0dp">
+
+				<LinearLayout
+					android:gravity="center"
+					android:layout_gravity="center"
+					android:layout_width="match_parent"
+					android:layout_height="100dp"
+					android:layout_marginTop="0dp">
+
+					<LinearLayout
+						android:gravity="center"
+						android:layout_gravity="center"
+						android:orientation="horizontal"
+						android:background="@drawable/redondo2"
+						android:layout_width="90dp"
+						android:layout_height="90dp">
+
+						<LinearLayout
+							android:gravity="center"
+							android:layout_gravity="center"
+							android:background="@drawable/redondo1"
+							android:layout_width="80dp"
+							android:layout_height="76dp"
+							android:layout_margin="7dp">
+
+							<pl.droidsonroids.gif.GifImageView
+								android:layout_width="match_parent"
+								android:layout_height="80dp"
+								android:layout_marginLeft="0dp"
+								android:layout_marginBottom="0dp"
+								android:src="@drawable/gato"
+								android:tint="@android:color/transparent"/>
+
+						</LinearLayout>
+
+					</LinearLayout>
+
+				</LinearLayout>
+
+				<LinearLayout
+					android:gravity="center"
+					android:orientation="horizontal"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="0dp"
+					android:layout_marginTop="80dp">
+
+					<LinearLayout
+						android:orientation="horizontal"
+						android:background="@drawable/background_mrx"
+						android:paddingLeft="5dp"
+						android:paddingTop="2dp"
+						android:paddingRight="5dp"
+						android:paddingBottom="2dp"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content">
+
+						<TextView
+							android:textSize="13dp"
+							android:textStyle="bold"
+							android:textColor="#FF000000"
+							android:layout_width="match_parent"
+							android:layout_height="wrap_content"
+							android:text="FREE"/>
+
+					</LinearLayout>
+
+				</LinearLayout>
+
+				<LinearLayout
+					android:orientation="vertical"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginTop="0dp">
+
+					<TextView
+						android:textSize="14dp"
+						android:textStyle="bold"
+						android:textColor="@color/colorText2"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:layout_marginLeft="0dp"
+						android:layout_marginTop="5dp"
+						android:text="Modificada Por:"/>
+
+					<TextView
+						android:textSize="13dp"
+						android:textStyle="bold"
+						android:textColor="#FF9E00FF"
+						android:autoLink="web"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:layout_marginLeft="0dp"
+						android:layout_marginTop="0dp"
+						android:layout_marginBottom="0dp"
+						android:text="@string/app_name"/>
+
+				</LinearLayout>
+
+				<LinearLayout
+					android:gravity="end"
+					android:orientation="vertical"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="5dp">
+
+					<TextView
+						android:textSize="14dp"
+						android:textStyle="bold"
+						android:textColor="@color/colorText2"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:layout_marginLeft="15dp"
+						android:layout_marginTop="5dp"
+						android:text="Desing by:"/>
+
+					<TextView
+						android:textSize="12dp"
+						android:autoLink="web"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:layout_marginLeft="15dp"
+						android:layout_marginTop="0dp"
+						android:layout_marginBottom="5dp"
+						android:text="https://t.me/iPANDAX"/>
+
+				</LinearLayout>
+
+			</RelativeLayout>
+
+			<LinearLayout
+				android:orientation="vertical"
+				android:background="@drawable/gris"
+				android:paddingTop="7dp"
+				android:paddingBottom="7dp"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:layout_marginTop="15dp"
+				android:paddingEnd="7dp"
+				android:layout_marginEnd="10dp">
+
+				<TextView
+					android:textSize="15dp"
+					android:textStyle="bold"
+					android:textColor="@color/colorText2"
+					android:layout_gravity="center_horizontal"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:layout_marginTop="5dp"
+					android:text="Terminos de Uso"/>
+
+				<TextView
+					android:textSize="13dp"
+					android:textStyle="bold"
+					android:textColor="@color/colorText2"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="15dp"
+					android:layout_marginTop="8dp"
+					android:text="1.Responsabilidad:"/>
+
+				<TextView
+					android:textSize="11dp"
+					android:textColor="@color/colorText2"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="15dp"
+					android:layout_marginTop="2dp"
+					android:text="HTTP Rubius es un protocolo SSH/SSL y TLS para intercambio seguro de datos entre dos maquinas a travéz de una red confiable. SSH protege la privacidad y la integridad de las identidades, los datos y los archivos transferidos. Tome el control de su privacidad y seguridad en línea con la mejor encriptación en su categoría. Disfrute internet como debe ser."/>
+
+				<TextView
+					android:textSize="13dp"
+					android:textStyle="bold"
+					android:textColor="@color/colorText2"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="15dp"
+					android:layout_marginTop="8dp"
+					android:layout_marginBottom="0dp"
+					android:text="2.Servicio y Garantias:"/>
+
+				<TextView
+					android:textSize="11dp"
+					android:textColor="@color/colorText2"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="15dp"
+					android:layout_marginTop="2dp"
+					android:text="Ofrecemos Un Tunnel VPN para asegurar sus datos y proteger su identidad de punta a punta."/>
+
+				<TextView
+					android:textSize="11dp"
+					android:textColor="@color/colorText2"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="15dp"
+					android:layout_marginTop="2dp"
+					android:text="No garantizamos el acceso total y permanente a los servidores, pero haremos todo lo posible por mantenerlos 100% disponibles para UD."/>
+
+				<TextView
+					android:textSize="11dp"
+					android:textColor="@color/colorText2"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="15dp"
+					android:layout_marginTop="2dp"
+					android:text="Nuestra aplicacion es 100% gratuita."/>
+
+				<TextView
+					android:textSize="13dp"
+					android:textStyle="bold"
+					android:textColor="@color/colorText2"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="15dp"
+					android:layout_marginTop="8dp"
+					android:layout_marginBottom="0dp"
+					android:text="3.Anuncios y Servidor:"/>
+
+				<TextView
+					android:textSize="11dp"
+					android:textColor="@color/colorText2"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="15dp"
+					android:layout_marginTop="2dp"
+					android:text="Mantendremos los servidores en linea 24/7 para que puedas usar cualquiera."/>
+
+				<TextView
+					android:textSize="11dp"
+					android:textColor="@color/colorText2"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="15dp"
+					android:layout_marginTop="2dp"
+					android:text="Los Anuncios se publican dependiendo el servidor al que estes conectado."/>
+
+				<TextView
+					android:textSize="13dp"
+					android:textStyle="bold"
+					android:textColor="@color/colorText2"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="15dp"
+					android:layout_marginTop="8dp"
+					android:layout_marginBottom="0dp"
+					android:text="4.Solucion de problemas:"/>
+
+				<TextView
+					android:textSize="11dp"
+					android:textColor="@color/colorText2"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="15dp"
+					android:layout_marginTop="2dp"
+					android:text="Despues de una actualización puede que no te carguen servidores, en la parte superior derecha dale click a los 3 puntos y dale borrar datos (perderas el tiempo acumulado)."/>
+
+				<TextView
+					android:textSize="13dp"
+					android:textStyle="bold"
+					android:textColor="@color/colorText2"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="15dp"
+					android:layout_marginTop="8dp"
+					android:layout_marginBottom="0dp"
+					android:text="5.Politicas de Privacidad:"/>
+
+				<LinearLayout
+					android:gravity="center_vertical"
+					android:orientation="horizontal"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginTop="5dp">
+
+					<ImageView
+						android:layout_width="35dp"
+						android:layout_height="35dp"
+						android:layout_marginLeft="15dp"
+						android:src="@drawable/politica"/>
+
+					<LinearLayout
+						android:gravity="center_vertical"
+						android:orientation="vertical"
+						android:layout_width="match_parent"
+						android:layout_height="wrap_content">
+
+						<TextView
+							android:textSize="11dp"
+							android:textColor="@color/colorText2"
+							android:layout_width="wrap_content"
+							android:layout_height="wrap_content"
+							android:layout_marginLeft="5dp"
+							android:text="Visita para ver nuestras politicas."/>
+
+						<TextView
+							android:textSize="11dp"
+							android:textColor="@color/colorText2"
+							android:autoLink="web"
+							android:layout_width="wrap_content"
+							android:layout_height="wrap_content"
+							android:layout_marginLeft="5dp"
+							android:layout_marginTop="2dp"
+							android:text="https://xnxx.com/privacy"/>
+
+					</LinearLayout>
+
+				</LinearLayout>
+
+			</LinearLayout>
+
+			<LinearLayout
+				android:orientation="vertical"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:layout_marginTop="5dp">
+
+				<TextView
+					android:textSize="14dp"
+					android:textStyle="bold"
+					android:textColor="@color/colorText2"
+					android:autoLink="web"
+					android:visibility="gone"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="15dp"
+					android:layout_marginTop="0dp"
+					android:layout_marginBottom="0dp"
+					android:text="Tutoriales de Uso"/>
+
+				<TextView
+					android:textSize="12dp"
+					android:autoLink="web"
+					android:visibility="gone"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="15dp"
+					android:layout_marginTop="0dp"
+					android:layout_marginBottom="5dp"
+					android:text="https://www.youtube.com/channel/UCNFOBubPGWn6dBl4XQDdCqg"/>
+
+				<TextView
+					android:textSize="14dp"
+					android:textStyle="bold"
+					android:textColor="@color/colorText2"
+					android:autoLink="web"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="15dp"
+					android:layout_marginTop="8dp"
+					android:layout_marginBottom="0dp"
+					android:text="Grupo de Telegram"
+					android:textAlignment="center"/>
+
+				<TextView
+					android:textSize="12dp"
+					android:autoLink="web"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="15dp"
+					android:layout_marginTop="0dp"
+					android:layout_marginBottom="5dp"
+					android:text="https://t.me/GRUPOiNET"
+					android:textAlignment="center"/>
+
+				<TextView
+					android:textSize="14dp"
+					android:textStyle="bold"
+					android:textColor="@color/colorText2"
+					android:autoLink="web"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="15dp"
+					android:layout_marginTop="8dp"
+					android:layout_marginBottom="0dp"
+					android:text="Quiero Donar"
+					android:textAlignment="center"/>
+
+				<TextView
+					android:textSize="12dp"
+					android:autoLink="web"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="15dp"
+					android:layout_marginTop="0dp"
+					android:layout_marginBottom="5dp"
+					android:text="https://t.me/iPANDAX"
+					android:textAlignment="center"/>
+
+			</LinearLayout>
+
+			<com.google.android.gms.ads.AdView
+				xmlns:app1="http://schemas.android.com/apk/res-auto"
+				android:layout_gravity="center"
+				android:id="@+id/adBannerSecondView"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:layout_marginTop="5dp"
+				android:layout_alignParentBottom="true"
+				android:layout_centerHorizontal="true"
+				app1:adSize="SMART_BANNER"
+				app1:adUnitId="ca-app-pub-6423236619605292/9732318193"/>
+
+		</LinearLayout>
+
+	</ScrollView>
+
+</RelativeLayout>
+

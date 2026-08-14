@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:id="@+id/main_layout"
+    android:background="@color/blue"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_weight="10.0">
+    
+    <LinearLayout
+        android:orientation="vertical"
+        android:background="#00000000"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        
+        <TextView
+            android:textSize="27sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFFFF"
+            android:gravity="center"
+            android:layout_gravity="center"
+            android:paddingLeft="32dp"
+            android:paddingRight="29dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="50dp"
+            android:layout_marginBottom="30dp"
+            android:text="DISPONIBILIDAD DE ANUNCIOS" />
+        
+        <LinearLayout
+            android:gravity="center"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="5.0">
+            
+            <ImageView
+                android:layout_gravity="center"
+                android:paddingLeft="16dp"
+                android:paddingRight="16dp"
+                android:layout_width="200dp"
+                android:layout_height="wrap_content"
+                android:src="@drawable/relojads" />
+            
+        </LinearLayout>
+        
+        <TextView
+            android:textSize="16sp"
+            android:textColor="#FFFFFFFF"
+            android:gravity="center"
+            android:layout_gravity="center"
+            android:paddingLeft="64dp"
+            android:paddingRight="64dp"
+            android:layout_width="wrap_content"
+            android:layout_height="0dp"
+            android:text="NOTA: No se podran cargar mas de 72 Horas o 3 Días de conexion, esta funcion se limito para que todas las personas que usan esta Aplicación puedan ver Anuncios para Cargar TIEMPO."
+            android:layout_weight="3.0" />
+        
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="62dp" />
+        
+    </LinearLayout>
+    
+</LinearLayout>

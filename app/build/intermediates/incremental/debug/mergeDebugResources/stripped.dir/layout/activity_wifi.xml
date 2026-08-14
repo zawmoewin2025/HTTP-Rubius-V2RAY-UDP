@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app1="http://schemas.android.com/apk/res-auto"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	android:orientation="vertical"
+	android:background="#00000000"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent">
+
+	<LinearLayout
+		android:orientation="horizontal"
+		android:background="@color/blue1"
+		android:layout_width="match_parent"
+		android:layout_height="55dp">
+
+		<ImageView
+			android:id="@+id/atras"
+			android:padding="15dp"
+			android:layout_width="55dp"
+			android:layout_height="55dp"
+			android:src="@drawable/back_icon"
+			app:tint="#FFFFFFFF"/>
+
+		<TextView
+			android:textSize="21dp"
+			android:textColor="#FFFFFFFF"
+			android:gravity="center|left"
+			android:layout_width="match_parent"
+			android:layout_height="55dp"
+			android:text="Compartir Wifi"
+			android:fontFamily="@font/fixedsys"/>
+
+	</LinearLayout>
+
+	<RelativeLayout
+		android:orientation="vertical"
+		android:background="@drawable/appfondo"
+		android:layout_width="match_parent"
+		android:layout_height="match_parent"
+		android:layout_marginTop="55dp">
+
+		<com.doctoror.particlesdrawable.ParticlesView
+			xmlns:app1="http://schemas.android.com/apk/res-auto"
+			android:layout_width="match_parent"
+			android:layout_height="match_parent"
+			app1:dotColor="#FF9E00FF"
+			app1:frameDelayMillis="10"
+			app1:lineColor="#FF9E00FF"
+			app1:lineDistance="86dp"
+			app1:lineThickness="1dp"
+			app1:maxDotRadius="3dp"
+			app1:minDotRadius="1dp"
+			app1:numDots="60"
+			app1:stepMultiplier="1.0"/>
+
+		<com.google.android.gms.ads.AdView
+			xmlns:app="http://schemas.android.com/apk/res-auto"
+			android:layout_gravity="center"
+			android:id="@+id/adBannerSecondView"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:layout_marginTop="5dp"
+			android:layout_marginBottom="0dp"
+			android:layout_alignParentBottom="true"
+			android:layout_centerHorizontal="true"
+			app:adSize="SMART_BANNER"
+			app:adUnitId="ca-app-pub-6423236619605292/9951810049"/>
+
+		<LinearLayout
+			android:orientation="vertical"
+			android:background="@drawable/gris"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:layout_marginTop="20dp"
+			android:layout_marginBottom="20dp"
+			android:layout_marginStart="20dp"
+			android:layout_marginEnd="20dp"
+			app:cardCornerRadius="20dp"
+			app:cardElevation="3dp">
+
+			<LinearLayout
+				android:background="@drawable/gris1"
+				android:padding="10dp"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:layout_marginTop="10dp"
+				android:layout_marginBottom="10dp"
+				android:layout_marginStart="10dp"
+				android:layout_marginEnd="10dp">
+
+				<LinearLayout
+					android:orientation="vertical"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content">
+
+					<LinearLayout
+						android:orientation="horizontal"
+						android:layout_width="match_parent"
+						android:layout_height="wrap_content"
+						android:layout_margin="5dp">
+
+						<TextView
+							android:textStyle="bold"
+							android:textColor="#FFFFFFFF"
+							android:layout_width="wrap_content"
+							android:layout_height="match_parent"
+							android:text="IP del Host:"/>
+
+						<LinearLayout
+							android:orientation="horizontal"
+							android:layout_width="match_parent"
+							android:layout_height="match_parent"
+							android:layout_weight="1.0"/>
+
+						<TextView
+							android:textStyle="bold"
+							android:textColor="#FF9E00FF"
+							android:autoLink="web"
+							android:id="@+id/ipproxy"
+							android:focusable="true"
+							android:clickable="true"
+							android:layout_width="wrap_content"
+							android:layout_height="match_parent"
+							android:layout_marginLeft="15dp"
+							android:text="Esperando..."
+							android:textIsSelectable="true"/>
+
+					</LinearLayout>
+
+					<LinearLayout
+						android:orientation="horizontal"
+						android:layout_width="match_parent"
+						android:layout_height="wrap_content"
+						android:layout_margin="5dp">
+
+						<TextView
+							android:textStyle="bold"
+							android:textColor="#FFFFFFFF"
+							android:layout_width="wrap_content"
+							android:layout_height="match_parent"
+							android:text="Puerto Proxy:"/>
+
+						<LinearLayout
+							android:orientation="horizontal"
+							android:layout_width="match_parent"
+							android:layout_height="match_parent"
+							android:layout_weight="1.0"/>
+
+						<TextView
+							android:id="@+id/portlayout"
+							android:textStyle="bold"
+							android:textColor="#FF9E00FF"
+							android:layout_width="wrap_content"
+							android:layout_height="match_parent"
+							android:layout_marginLeft="15dp"
+							android:text="8080"
+							android:textIsSelectable="true"/>
+
+					</LinearLayout>
+
+				</LinearLayout>
+
+			</LinearLayout>
+
+			<LinearLayout
+				android:background="@drawable/gris1"
+				android:padding="10dp"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:layout_marginTop="10dp"
+				android:layout_marginBottom="10dp"
+				android:layout_marginStart="10dp"
+				android:layout_marginEnd="10dp">
+
+				<TextView
+					android:textColor="#df0d0d"
+					android:textSize="12dp"
+					android:gravity="center_horizontal"
+					android:id="@+id/tv_info"
+					android:visibility="visible"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:text="Wi-Fi Share DESACTIVADO, Oprime el boton para activar la funcion."/>
+
+			</LinearLayout>
+
+			<LinearLayout
+				android:gravity="center"
+				android:orientation="vertical"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content">
+
+				<ImageView
+					android:gravity="center"
+					android:id="@+id/sinwifi"
+					android:layout_width="100dp"
+					android:layout_height="120dp"
+					android:src="@drawable/ap"/>
+
+				<pl.droidsonroids.gif.GifImageView
+					android:gravity="center"
+					android:id="@+id/conwifi"
+					android:visibility="gone"
+					android:layout_width="100dp"
+					android:layout_height="120dp"
+					android:src="@drawable/wifi_gif"/>
+
+				<ToggleButton
+					android:textColor="#FFFFFFFF"
+					android:id="@+id/cb_enable1"
+					android:background="@drawable/toogle_option"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginTop="10dp"
+					android:layout_marginBottom="10dp"
+					android:textOn="Desactivar Wi-Fi Shared"
+					android:textOff="Activar Wi-Fi Shared"
+					android:text="ToggleButton"
+					android:layout_marginStart="10dp"
+					android:layout_marginEnd="10dp"/>
+
+			</LinearLayout>
+
+			<LinearLayout
+				android:orientation="horizontal"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content">
+
+				<Button
+					android:textColor="#FFFFFFFF"
+					android:gravity="center"
+					android:layout_gravity="center"
+					android:id="@+id/restart"
+					android:background="@drawable/gris"
+					android:visibility="gone"
+					android:clickable="true"
+					android:layout_width="220dp"
+					android:layout_height="wrap_content"
+					android:layout_marginTop="10dp"
+					android:layout_marginBottom="2dp"
+					android:text=" Restar - Wi-Fi"
+					android:layout_weight="1.0"
+					android:layout_marginStart="10dp"
+					android:layout_marginEnd="10dp"
+					app:cornerRadius="5dp"/>
+
+				<Button
+					android:textColor="#FFFFFFFF"
+					android:gravity="center"
+					android:layout_gravity="center"
+					android:id="@+id/WiFiTetherButton"
+					android:background="@drawable/grisrenovar"
+					android:clickable="true"
+					android:layout_width="220dp"
+					android:layout_height="wrap_content"
+					android:layout_marginTop="10dp"
+					android:layout_marginBottom="10dp"
+					android:text="Activar Anclaje"
+					android:layout_weight="1.0"
+					android:layout_marginStart="10dp"
+					android:layout_marginEnd="10dp"
+					app:cornerRadius="5dp"
+					app:rippleColor="#FF00BFA5"/>
+
+			</LinearLayout>
+
+		</LinearLayout>
+
+	</RelativeLayout>
+
+</RelativeLayout>
+

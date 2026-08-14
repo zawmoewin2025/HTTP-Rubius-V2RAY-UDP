@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools"
+	tools:ignore="MissingTranslation">
+
+    <string name="app_name">HTTP Rubius</string>
+
+	<string name="about">Información</string>
+	<string name="config">Configuración</string>
+	<string name="settings">Ajustes</string>
+	<string name="settings_ssh">Configuración SSH</string>
+	<string name="network_mobile">Red Móvil</string>
+	<string name="method_connection">Metodo de Conexión</string>
+	<string name="rate_app">Calificación</string>
+	<string name="feedback">Reporte de Errores</string>
+	<string name="first_start_msg">Esta aplicación fue desarrollada para usuarios avanzados, tenga esto en cuenta cuando la use.</string>
+	<string name="title_login_main">Detalles de Registro</string>
+
+	<!-- Preference -->
+	<string name="category_forward_udp">Redirección UDP</string>
+	<string name="title_forward_udp">Redirigir UDP</string>
+	<string name="summary_forward_udp">Se activó la redirección para el servidor remoto. Si no, UDP no funcionará.</string>
+	<string name="title_resolver_udp">UDP Gateway (remoto)</string>
+	<string name="summary_resolver_udp">Por Defecto (7300)</string>
+	<string name="category_forward_dns">Reenvío DNS</string>
+	<string name="title_forward_dns">Reenviar DNS</string>
+	<string name="summary_forward_dns">Si está activo, redirige las solicitudes al servidor remoto. De lo contrario, el sistema local utilizará DNS.</string>
+	<string name="title_dns_primary">DNS Primario</string>
+	<string name="summary_dns_primary">Por Defecto (1.1.1.1)</string>
+	<string name="dialog_message_dns_primary">Ingrese la IP DNS</string>
+	<string name="category_advanced_settings">Configuraciones Avanzadas</string>
+	<string name="title_hide_log">Ocultar Registro al Inicar</string>
+	<string name="summary_hide_log">Si activo el registro no se mostrará automáticamente.</string>
+	<string name="title_auto_clear_log">Limpiar Registros Automáticamente</string>
+	<string name="summary_auto_clear_log">Si activo los Registros, se eliminarán automáticamente.</string>
+	<string name="category_forward_port">Reenvío de Puertos</string>
+	<string name="title_mode_debug">Modo de Depuración</string>
+	<string name="summary_mode_debug">Le permite ver información más avanzada en los registros.</string>
+	<string name="title_number_max_threads">Número máximo de Subprocesos</string>
+	<string name="summary_number_max_threads">Cuanto mayor sea el número de subprocesos, mayor será el consumo de energía y la velocidad de conexión en su dispositivo.</string>
+	<string name="category_filter_apps">Filtro de Aplicaciones</string>
+	<string name="title_filter_apps">Filtrar Aplicaciones</string>
+	<string name="title_bypass_mode">Modo Bypass</string>
+	<string name="summary_bypass_modo">Si está activo, o el tráfico de las aplicaciones seleccionadas se enviará directamente.</string>
+	<string name="title_apps_list">Lista de Apps</string>
+	<string name="summary_apps_list">Introduzca un nombre de paquete por línea. Busque en Configuración -> Aplicaciones el nombre del paquete de la aplicación.</string>
+	<string name="category_settings_adicionais">Configuraciones Adicionales</string>
+	<string name="title_mode_night">Modo Nocturno (beta)</string>
+	<string name="title_ping_time">Ping (segundos)</string>
+	<string name="category_user_interface">Interfaz de Usuario</string>
+	<string name="title_language">Idioma</string>
+	<string name="category_tunnel">Túnel</string>
+
+	<string name="ssh_server">Servidor</string>
+	<string name="ssh_port">Puerto</string>
+	<string name="ssh_porta_local">Puerto Local (Socks5)</string>
+	<string name="payload">Texto de Conexión</string>
+	<string name="proxy_remote">Proxy Remoto</string>
+	<string name="proxy_ip">Proxy IP/Host</string>
+	<string name="proxy_port">Puerto</string>
+	<string name="proxy_auth">Proxy Authentication</string>
+	<string name="proxy_user">Usuario</string>
+	<string name="proxy_pass">Contraseña</string>
+	<string name="dir_name">Pasta</string>
+
+	<string name ="alert_exit">¿Está seguro/a que quiere salir?</string>
+	<string name="alert_clear_settings">¿Estás seguro/a de que quieres configuración personalizada??</string>
+	<string name="no_value">Vacío</string>
+	<string name="blocked">Bloqueado</string>
+	<string name="expired">Caducado</string>
+	<string name="title_delete_file">Excluir Archivo</string>
+	<string name="alert_delete_file">¿Quieres incluir este archivo?</string>
+	<string name="dir_home_name">Memoria Interna</string>
+	<string name="select_file_setting">Seleccione Archivo</string>
+	<string name="title_permission_request">Otorgar Permisos</string>
+	<string name="message_permission_request">Por favor, es necesario otorgar los permisos necesarios para que la aplicación funcione correctamente.</string>
+	<string name="show_license">Ver Licencias</string>
+
+	<!--- export settings -->
+	<string name="name_file">Nombre del Archivo</string>
+	<string name="export_button">Exportar</string>
+	<string name="title_security">Candado de Seguridad</string>
+	<string name="check_protect">Bloquear la configuración y evitar la edición</string>
+	<string name="title_extra">Extra</string>
+	<string name="check_block_root">Bloquear Root</string>
+	<string name="check_show_login_start">Mostrar login al Iniciar</string>
+	<string name="check_date_valid">Establecer Fecha de Caducidad</string>
+	<string name="input_note_msg">Mensaje / Nota para los usuarios (opcional)</string>
+	<string name="alert_block_settings">El bloqueo de configuración no garantiza el 100 % de seguridad</string>
+	<string name="error_empty_name_file">El nombre del archivo no debe estar vacío</string>
+
+	<!--- action messages -->
+	<string name="minimize">Minimizar</string>
+	<string name="exit">Salir</string>
+	<string name="yes">Si</string>
+	<string name="no">No</string>
+	<string name="save">Guardar</string>
+	<string name="open">Abrir</string>
+	<string name="more">más</string>
+	<string name="cancel">Cancelar</string>
+	<string name="wait">Esperar</string>
+	<string name="attention">Atención</string>
+	<string name="ok">Ok</string>
+	<string name="close">Cerrar</string>
+	<string name="open_with">Abrir con</string>
+	<string name="clear_settings">Restaurar</string>
+	<string name="clear_logs">Borrar Registros</string>
+	<string name="settings_ImportExport">Importar/Exportar</string>
+	<string name="settings_import">Importar Configuración</string>
+	<string name="settings_export">Exportar Configuración</string>
+	<string name="actived">Activado</string>
+	<string name="disabled">Desactivado</string>
+
+	<!--Welcome Wizard strings (DJH)-->
+	<string name="wizard_details">Algunos detalles de NetFree MX</string>
+	<string name="wizard_details_msg">NetFree MX es un cliente VPN que funciona a través de un servidor SSH. La aplicación en sí es inútil sin una configuración, por lo que es solo para usuarios avanzados.</string>
+	<string name="payload_details">Palabras Clave</string>
+	<string name="payload_details_msg">Las siguientes palabras clave se admiten actualmente en el texto de conexión: [method] [host_port] [ssh] [host] [port] [protocol] [crlf] [cr] [lf] [lfcr] [ua] [random=*;] [rotate=*;] [split] [delay_split]</string>
+	<string name="project_home">Desarrollador Inicio:</string>
+	<string name="project_urls">http://t.me/MRX470</string>
+	<string name="third_party_software">Third Party Software</string>
+	<string name="jsocks_version">JSocks v1.0.1: https://jsocks.sourceforge.net</string>
+	<string name="trileadssh2_version">Trilead SSH-2 Build 217: https://github.com/jenkinsci/trilead-ssh2</string>
+
+	<!--- error messages -->
+	<string name="error_tunnel_service_execution">Servicio en ejecución, deténgalo primero</string>
+	<string name="error_no_supported">Función no admitida por su dispositivo</string>
+	<string name="error_invalid_settings">Configuración no válida</string>
+	<string name="error_settings_blocked">Configuración bloqueada</string>
+	<string name="error_delete_file">No se pudo eliminar el archivo</string>
+	<string name="error_file_config_incompatible">Archivo no soportado</string>
+	<string name="error_file_not_found">Archivo no encontrado</string>
+	<string name="error_permission_writer_required">Se requiere permiso de escritura</string>
+	<string name="error_date_selected_invalid">El día seleccionado no puede ser menos que hoy</string>
+	<string name="error_export_settings">No se pudo exportar la configuración</string>
+	<string name="success_clear_settings">Se restauraron los ajustes</string>
+	<string name="success_import_settings">Archivo importado</string>
+	<string name="success_export_settings">Configuración exportada</string>
+
+	<!-- Ainda Falta Traduzir -->
+	<string name="title_agradecimento_especial">Agradecimientos especiales a</string>
+	<string name="error_userpass_empty">Ingrese el nombre de usuario / contraseña proporcionado por el creador de la configuración</string>
+	<string name="title_disable_delay_ssh">Desactivar retraso de TCP</string>
+	<string name="summary_disable_delay_ssh">Si está activo, no habrá demoras entre las solicitudes, lo que puede mejorar el ping o incluso la velocidad de la conexión.</string>
+	<string name="title_tethering_subnet">Anclaje de Subred (beta)</string>
+	<string name="summary_tethering_subnet">Habilítelo si tiene problemas para compartir sus dispositivos en Internet.</string>
+    <string name="exit_title">Deseas Salir de la Aplicacion?</string>
+    <string name="warning">Advertencia</string>
+    <string name="update">Actualizar</string>
+
+</resources>
+

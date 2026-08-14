@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    
+    <LinearLayout
+        android:background="@drawable/grisrenovar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="35dp"
+        app:cardCornerRadius="20dp"
+        app:cardElevation="3dp">
+        
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+            
+            <LinearLayout
+                android:gravity="center"
+                android:orientation="vertical"
+                android:background="@drawable/renovarbg"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp">
+                
+                <LinearLayout
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:background="@drawable/renovarbg"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="0dp">
+                    
+                    <TextView
+                        android:textSize="22dp"
+                        android:textStyle="bold"
+                        android:textColor="#FFFFFFFF"
+                        android:gravity="center"
+                        android:layout_width="match_parent"
+                        android:layout_height="45dp"
+                        android:layout_marginTop="3dp"
+                        android:text="Felicidades!!" />
+                    
+                </LinearLayout>
+                
+                <LinearLayout
+                    android:gravity="center"
+                    android:background="#00000000"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+                    
+                    <ImageView
+                        android:background="#FF0E3C41"
+                        android:layout_width="match_parent"
+                        android:layout_height="10dp"
+                        android:adjustViewBounds="true" />
+                    
+                </LinearLayout>
+                
+            </LinearLayout>
+            
+            <LinearLayout
+                android:gravity="center"
+                android:orientation="vertical"
+                android:id="@+id/happLinearLayout1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="10dp">
+                
+                <pl.droidsonroids.gif.GifImageView
+                    android:layout_width="180dp"
+                    android:layout_height="50dp"
+                    android:layout_marginBottom="10dp"
+                    android:src="@drawable/timeadd" />
+                
+                <TextView
+                    android:textSize="18dp"
+                    android:textColor="#FFFFFFFF"
+                    android:gravity="center"
+                    android:autoLink="web"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Has añadido 2 horas a tu conexión." />
+                
+            </LinearLayout>
+            
+            <RelativeLayout
+                android:gravity="center"
+                android:layout_gravity="center"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="10dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginRight="10dp"
+                android:layout_marginBottom="5dp">
+                
+                <LinearLayout
+                    android:gravity="bottom|center"
+                    android:orientation="horizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+                    
+                    <LinearLayout
+                        android:gravity="center"
+                        android:orientation="horizontal"
+                        android:id="@+id/hadsButtonhoras"
+                        android:background="@drawable/button_blue"
+                        android:padding="5dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp"
+                        android:layout_marginBottom="10dp"
+                        app:cardCornerRadius="10dp"
+                        app:cardElevation="10dp">
+                        
+                        <TextView
+                            android:textSize="18dp"
+                            android:textStyle="bold"
+                            android:textColor="#FFFFFFFF"
+                            android:background="#00000000"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="10dp"
+                            android:layout_marginRight="10dp"
+                            android:text="Aceptar y Disfrutar"
+                            android:layout_alignParentStart="true" />
+                        
+                    </LinearLayout>
+                    
+                </LinearLayout>
+                
+            </RelativeLayout>
+            
+        </LinearLayout>
+        
+    </LinearLayout>
+    
+</LinearLayout>

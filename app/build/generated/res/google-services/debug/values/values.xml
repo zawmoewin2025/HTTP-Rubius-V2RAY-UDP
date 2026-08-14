@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="default_web_client_id" translatable="false">1080080806537-t37u7gfgcarr5s5g8rgel80tc3rsk2h6.apps.googleusercontent.com</string>
+    <string name="gcm_defaultSenderId" translatable="false">1080080806537</string>
+    <string name="google_api_key" translatable="false">AIzaSyAY1EO2xcCLWdv_Ygk7fnAHFfkT-h5z0Yk</string>
+    <string name="google_app_id" translatable="false">1:1080080806537:android:d6085f781de87e7fd30c58</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyAY1EO2xcCLWdv_Ygk7fnAHFfkT-h5z0Yk</string>
+    <string name="google_storage_bucket" translatable="false">netfree-mx.appspot.com</string>
+    <string name="project_id" translatable="false">netfree-mx</string>
+</resources>

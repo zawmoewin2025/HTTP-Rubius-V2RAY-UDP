@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:background="@color/blue"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    
+    <LinearLayout
+        android:orientation="vertical"
+        android:background="@color/green"
+        android:layout_width="match_parent"
+        android:layout_height="200dp">
+        
+        <LinearLayout
+            android:orientation="vertical"
+            android:background="#FF07191B"
+            android:layout_width="match_parent"
+            android:layout_height="141dp">
+            
+            <LinearLayout
+                android:gravity="left"
+                android:layout_gravity="center"
+                android:orientation="vertical"
+                android:paddingTop="30dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                
+                <LinearLayout
+                    android:gravity="center"
+                    android:layout_gravity="center"
+                    android:orientation="horizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp">
+                    
+                    <TextView
+                        android:textSize="14dp"
+                        android:textColor="#FFFFFFFF"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="2022 ©" />
+                    
+                    <TextView
+                        android:textSize="16dp"
+                        android:textColor="#FF9E00FF"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="2dp"
+                        android:layout_marginRight="2dp"
+                        android:text="Rubius VPN" />
+                    
+                    <TextView
+                        android:textSize="14dp"
+                        android:textColor="#FFFFFFFF"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="0dp"
+                        android:text="Dev." />
+                    
+                </LinearLayout>
+                
+            </LinearLayout>
+            
+            <LinearLayout
+                android:gravity="center"
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="0dp">
+                
+                <TextView
+                    android:textSize="12dp"
+                    android:textColor="#FFFFFFFF"
+                    android:id="@+id/nav_headerAppVersion"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Unknown"
+                    android:alpha="0.5" />
+                
+            </LinearLayout>
+            
+        </LinearLayout>
+        
+    </LinearLayout>
+    
+    <LinearLayout
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="105dp"
+        android:layout_marginTop="90dp">
+        
+        <LinearLayout
+            android:gravity="center"
+            android:layout_gravity="center"
+            android:orientation="horizontal"
+            android:background="@drawable/redondo1"
+            android:layout_width="95dp"
+            android:layout_height="95dp">
+            
+            <de.hdodenhof.circleimageview.CircleImageView 
+				xmlns:app="http://schemas.android.com/apk/res-auto"
+                android:id="@+id/userImage1"
+                android:layout_width="85dp"
+                android:layout_height="85dp"
+                android:src="@drawable/ap"
+                app:civ_border_color="#FF000000" />
+            
+        </LinearLayout>
+        
+    </LinearLayout>
+    
+    <LinearLayout
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="0dp"
+        android:layout_marginTop="178dp">
+        
+        <LinearLayout
+            android:orientation="horizontal"
+            android:id="@+id/nouser00"
+            android:background="@drawable/background_mrx"
+            android:paddingLeft="5dp"
+            android:paddingTop="2dp"
+            android:paddingRight="5dp"
+            android:paddingBottom="2dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+            
+            <TextView
+                android:textSize="13dp"
+                android:textStyle="bold"
+                android:textColor="@color/blue"
+                android:id="@+id/userhomeName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Free" />
+            
+        </LinearLayout>
+        
+    </LinearLayout>
+    
+</RelativeLayout>

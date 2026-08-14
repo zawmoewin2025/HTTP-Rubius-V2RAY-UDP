@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	android:padding="5.0dip"
+	android:layout_width="fill_parent"
+	android:layout_height="wrap_content"
+	android:layout_marginStart="10.0dip"
+	app:cardBackgroundColor="#ff2a3839"
+	android:layout_marginEnd="10.0dip"
+	app:cardCornerRadius="10.0dip"
+	app:cardUseCompatPadding="true"
+>
+
+	<LinearLayout
+		android:orientation="vertical"
+		android:layout_width="fill_parent"
+		android:layout_height="wrap_content">
+
+		<LinearLayout
+			android:gravity="center|left"
+			android:orientation="horizontal"
+			android:padding="10.0dip"
+			android:layout_width="fill_parent"
+			android:layout_height="wrap_content">
+
+			<ImageView
+				android:id="@+id/server_image"
+				android:layout_width="40.0dip"
+				android:layout_height="40.0dip"
+				android:layout_marginLeft="7.0dip"/>
+
+			<LinearLayout
+				android:orientation="vertical"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content">
+
+				<TextView
+					android:textSize="17.0sp"
+					android:textStyle="bold"
+					android:textColor="#ffffffff"
+					android:id="@+id/server_name"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="10.0dip"/>
+
+				<TextView
+					android:textSize="14.0sp"
+					android:textStyle="bold"
+					android:textColor="#ffffffff"
+					android:id="@+id/server_pais"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="10.0dip"/>
+
+			</LinearLayout>
+
+			<TextView
+				android:textSize="14.0sp"
+				android:textStyle="bold"
+				android:textColor="#ffffffff"
+				android:id="@+id/server_info"
+				android:layout_width="0dp"
+				android:visibility="gone"
+				android:layout_height="0dp"
+				android:layout_marginLeft="10.0dip"/>
+
+			<LinearLayout
+				android:gravity="right"
+				android:orientation="vertical"
+				android:layout_width="fill_parent"
+				android:layout_height="wrap_content">
+
+				<ImageView
+					android:layout_width="20.0dip"
+					android:layout_height="20.0dip"
+					android:layout_marginRight="10.0dip"
+					android:src="@drawable/signal"/>
+
+			</LinearLayout>
+
+		</LinearLayout>
+
+	</LinearLayout>
+
+</androidx.cardview.widget.CardView>
+

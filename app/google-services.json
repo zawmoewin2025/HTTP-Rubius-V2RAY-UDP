@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1080080806537",
+    "project_id": "netfree-mx",
+    "storage_bucket": "netfree-mx.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1080080806537:android:d6085f781de87e7fd30c58",
+        "android_client_info": {
+          "package_name": "com.netfreemexico.netfreemx"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1080080806537-e8gtpiibhhic3fhous8l9endinp6h5h3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.netfreemexico.netfreemx",
+            "certificate_hash": "abfa75775334322978b93d9ead3132b7a8e36c37"
+          }
+        },
+        {
+          "client_id": "1080080806537-t37u7gfgcarr5s5g8rgel80tc3rsk2h6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAY1EO2xcCLWdv_Ygk7fnAHFfkT-h5z0Yk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1080080806537-t37u7gfgcarr5s5g8rgel80tc3rsk2h6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout 
+	xmlns:android="http://schemas.android.com/apk/res/android" 
+	xmlns:sweet="http://schemas.android.com/apk/res-auto" 
+	xmlns:aapt="http://schemas.android.com/aapt" 
+	android:gravity="center_vertical" 
+	android:orientation="horizontal" 
+	android:background="@drawable/spinnergris" 
+	android:paddingLeft="10dp" 
+	android:paddingTop="8dp" 
+	android:paddingRight="10dp" 
+	android:paddingBottom="8dp" 
+	android:layout_width="match_parent" 
+	android:layout_height="match_parent">
+	
+    <ImageView 
+		android:id="@+id/itemImage" 
+		android:layout_width="35dp" 
+		android:layout_height="35dp"/>
+	
+    <LinearLayout 
+		android:orientation="vertical" 
+		android:layout_width="wrap_content" 
+		android:layout_height="wrap_content" 
+		android:layout_marginLeft="5dp">
+		
+        <TextView 
+			android:textSize="13dp" 
+			android:textStyle="bold" 
+			android:textColor="@color/white"
+			android:id="@+id/itemName" 
+			android:layout_width="wrap_content" 
+			android:layout_height="wrap_content" 
+			android:text="Text"/>
+		
+        <TextView 
+			android:textAppearance="?android:attr/textAppearanceSmall" 
+			android:textSize="11sp" 
+			android:typeface="monospace" 
+			android:textColor="@color/blue" 
+			android:gravity="center" 
+			android:id="@+id/tvCountry" 
+			android:visibility="gone" 
+			android:layout_width="wrap_content" 
+			android:layout_height="wrap_content"/>
+		
+    </LinearLayout>
+	
+    <LinearLayout 
+		android:gravity="right" 
+		android:orientation="vertical" 
+		android:layout_width="match_parent" 
+		android:layout_height="wrap_content">
+		
+        <ImageView android:layout_width="17dp" 
+			android:layout_height="17dp" 
+			android:src="@drawable/signal"/>
+		
+        <LinearLayout 
+			android:gravity="center" 
+			android:orientation="horizontal" 
+			android:id="@+id/ok12" 
+			android:background="@drawable/stroke" 
+			android:visibility="gone" 
+			android:layout_width="60dp" 
+			android:layout_height="25dp">
+			
+            <TextView 
+				android:textSize="10sp" 
+				android:textStyle="bold" 
+				android:textColor="#ffffff"
+				android:id="@+id/tvInfo" 
+				android:visibility="gone" 
+				android:layout_width="wrap_content" 
+				android:layout_height="wrap_content" 
+				android:text="Text"/>
+			
+        </LinearLayout>
+		
+    </LinearLayout>
+	
+</LinearLayout>
+

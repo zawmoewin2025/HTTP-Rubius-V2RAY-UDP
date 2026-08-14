@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<color name="float_transparent">#00000000</color>
+	<color name="black">#99000000</color>
+    <color name="sweet_dialog_bg_color">#ffffff</color>
+    <color name="button_text_color">#ffffff</color>
+    <color name="gray_btn_bg_color">@color/blue</color>
+    <color name="gray_btn_bg_pressed_color">@color/blue</color>
+    <color name="blue_btn_bg_color">@color/blue</color>
+    <color name="blue_btn_bg_pressed_color">@color/blue</color>
+    <color name="red_btn_bg_color">@color/blue</color>
+    <color name="red_btn_bg_pressed_color">@color/blue</color>
+    <color name="error_stroke_color">@color/red</color>
+    <color name="success_stroke_color">@color/blue</color>
+    <color name="trans_success_stroke_color">@color/blue</color>
+    <color name="warning_stroke_color">@color/blue</color>
+	<color name="red">#FD1C0D</color>
+	<color name="yellow">#EEFD00</color>
+	<color name="green">#152021</color>
+	<!--<color name="blue">@color/green</color>-->
+	<!--<color name="blue2">#152021</color>-->
+	<color name="h_c2">#FFffff</color>
+    <color name="h_c">@color/blue</color>
+	<!--<color name="colorText2">#000000</color>-->
+
+	<color name="rippelColor">#000000</color>
+	<color name="rippelColor1">#000000</color>
+
+	<color name="udp1">#425e5e</color>
+	<color name="udp2">#ffffff</color>
+
+	<color name="globe_network">#000000</color>
+	<color name="globe_network2">#ff32b7fc</color>
+	<color name="globe_tm_network">#860394</color>
+	<color name="globe_tm_network2">#fff000</color>
+	<color name="smart_network">#ff4baa4b</color>
+	<color name="smart_network2">#ff33a6e4</color>
+	<color name="smart_tnt_network">#ff4baa4b</color>
+	<color name="smart_tnt_network2">#fff000</color>
+	<color name="success">@color/blue</color>
+	<color name="sun_network">#fff000</color>
+	<color name="sun_network2">#fff000</color>
+	<color name="tm_network">#fff000</color>
+	<color name="tm_network2">#ff7939ec</color>
+	<color name="tnt_network">#fff000</color>
+	<color name="tnt_network2">#fffa2167</color>
+	
+	<color name="gray_light">@color/blue</color>
+	<color name="blue">#152021</color>
+	<color name="blue1">#152021</color>
+	<color name="blue2">#fff000</color>
+	<color name="blue3">#2e6268</color> <!-- Color Gradiente Boton Conectar -->
+	<color name="blue_light">@color/blue</color>
+	<color name="vince">#ffffff</color> <!-- Color Cardview -->
+	<color name="bg_rounted">@color/gray3</color>
+	<color name="gray">#000000</color>
+	<color name="gray2">#DEDEDE</color>
+	<color name="gray3">#f2f2f2</color>
+	<color name="blue4">#108700</color>
+	<color name="black_light">#333333</color>
+	<color name="white">#ffffff</color>
+	<!--<color name="green">#152021</color>-->
+	<color name="romz_color">#000000</color>
+	<color name="spinner_bg">@color/bg_rounted</color>
+	<color name="tab_bg">@color/blue</color>
+	<color name="tab_text">#2e6268</color>
+	<color name="tab">@color/white</color>
+	<color name="toolbar_bg">@color/blue</color>
+
+	<color name="colorPrimary">@color/blue</color>
+	<color name="colorPrimaryDark">#067d9b</color>
+	<color name="colorSecondary">@color/blue</color>
+	<color name="colorAccent">#FF9E00FF</color>
+
+	<color name="textColorPrimary">#FFFFFF</color><!-- Color del Texto Menu Drawer -->
+	<color name="textColorSecondary">@color/colorText2</color>
+	<color name="colorTextEnabled">@color/blue</color>
+	<color name="colorTextDisabled">#FFFFFF</color>
+
+	<color name="colorText">@color/colorText2</color>
+	<color name="colorText2">#ffffff</color>  <!-- Color del Texto en General -->
+	<color name="colorPrimaryBackground">@color/blue</color>
+	<color name="colorSecondaryBackground">@color/blue</color>
+</resources>

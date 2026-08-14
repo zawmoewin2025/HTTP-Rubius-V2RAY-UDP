@@ -1,0 +1,20 @@
+{
+  "allFiles": [
+    {
+      "file": "/storage/emulated/0/AndroidIDEProjects/NetFree MX/app/src/main/java/com/netfreemexico/netfreemx/NetFreeMXMainActivity.java",
+      "selection": {
+        "end": {
+          "column": 48,
+          "index": -1,
+          "line": 303
+        },
+        "start": {
+          "column": 48,
+          "index": -1,
+          "line": 303
+        }
+      }
+    }
+  ],
+  "selectedFile": "/storage/emulated/0/AndroidIDEProjects/NetFree MX/app/src/main/java/com/netfreemexico/netfreemx/NetFreeMXMainActivity.java"
+}

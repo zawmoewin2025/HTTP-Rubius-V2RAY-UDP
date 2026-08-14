@@ -1,0 +1,3 @@
+
+rootProject.name = "NetFree MX"
+include ':app'
